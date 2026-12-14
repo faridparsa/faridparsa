@@ -354,7 +354,8 @@ def compute_line_timings(
 
     del_timings: list[tuple[float, float]] = [(0.0, 0.0)] * len(lines)
     d_cursor = cfg.scene_duration - cfg.fade_duration * 2
-    for idx in range(len(lines) - 1, -1, -1):
+    # Walk backward in time from top line to bottom line so the bottom line deletes first
+    for idx in range(len(lines)):
         dur = max(1, len(lines[idx])) * del_rate
         del_timings[idx] = (d_cursor - dur, d_cursor)
         d_cursor -= dur + 0.01 * scale

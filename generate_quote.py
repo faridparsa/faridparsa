@@ -30,9 +30,9 @@ THEMES: dict[str, Theme] = {
         border="#388bfd",
         pill_bg="#12263f",
     ),
-    "wit": Theme(
-        key="wit",
-        label="dev-wit",
+    "research": Theme(
+        key="research",
+        label="research",
         accent="#3fb950",
         border="#2ea043",
         pill_bg="#112b1c",
@@ -44,9 +44,9 @@ THEMES: dict[str, Theme] = {
         border="#a371f7",
         pill_bg="#25193a",
     ),
-    "startup": Theme(
-        key="startup",
-        label="leverage",
+    "impact": Theme(
+        key="impact",
+        label="impact",
         accent="#f0b429",
         border="#d29922",
         pill_bg="#33260f",
@@ -55,82 +55,76 @@ THEMES: dict[str, Theme] = {
 
 QUOTES_BY_CATEGORY: dict[str, list[str]] = {
     "strategy": [
-        "There is no place like 127.0.0.1.",
-        "Focus: CS x Business Strategy.",
-        "Turning caffeine & edge cases into ROI.",
+        "Focus: Computer Science x Business Strategy.",
+        "Turning algorithmic insight into durable economic value.",
         "Strategy without execution is just a slide deck.",
         "Building scalable systems & defensible moats.",
         "Code is a liability; solving the right problem is the asset.",
-        "Optimizing latency in code and friction in strategy.",
-        "First make it work, then make it scale, then make it profitable.",
-        "Data beats opinions—unless the data pipeline is broken.",
-        "Translating 'can we add AI to this?' into actual architecture.",
+        "Optimizing latency in systems and friction in markets.",
+        "Data beats opinions—unless the identification strategy is broken.",
+        "Translating 'can we add AI to this?' into rigorous architecture.",
         "Great engineering builds the engine; great strategy picks the road.",
-        "Ship fast, measure real user behavior, kill vanity metrics.",
-        "Technical debt is just venture debt paid in developer hours.",
-        "The best code is the code you didn't need to write.",
-        "Product-market fit fixes almost everything; architecture fixes the rest.",
+        "Technical debt is venture debt paid in developer hours.",
         "A roadmap without trade-offs is just a wish list.",
-        "Think in systems, validate with customers, execute in sprints.",
         "Automate the predictable so humans can solve the ambiguous.",
-        "Simplicity scales; complexity compounds.",
-        "Your architecture is a mirror of your business priorities.",
+        "Your system architecture is a mirror of your organizational incentives.",
+        "Markets reward speed; science rewards rigor; the best work bridges both.",
+        "Every product decision is an implicit hypothesis about human behavior.",
+        "AI shifts the bottleneck from generating answers to asking better questions.",
+        "Good strategy says 'no' to ten good ideas to fund one great one.",
+        "Elegance is when technical design and economic incentives align.",
     ],
-    "wit": [
-        "My code works; I have no idea why. Ship it.",
-        "99 little bugs in the code... take one down, 127 bugs left.",
-        "Automating myself out of repetitive meetings.",
-        "Works on my machine—let's containerize my machine.",
+    "research": [
+        "There is no place like 127.0.0.1.",
+        "Correlation is not causation—but it sure raises an eyebrow.",
         "In theory, theory and practice are the same. In prod, they aren't.",
-        "Debugging is being the detective in a crime you committed.",
-        "Weeks of coding can save you hours of planning.",
-        "It's not a bug; it's an undocumented enterprise feature.",
+        "Debugging is being the detective in a mystery you wrote yourself.",
+        "Weeks of coding can sometimes save you hours of reading the literature.",
+        "Reviewer #2 would like you to run one more ablation study.",
+        "My model converged; now comes the hard part—explaining why.",
+        "Documentation is a love letter you write to your future co-authors.",
+        "Cache invalidation, naming variables, and p-hacking.",
         "A SQL query walks into a bar, sees two tables, and asks: 'Can I join you?'",
-        "There are 10 types of people: those who understand binary and those who don't.",
-        "Premature optimization is the root of all evil.",
-        "Always code as if the person maintaining your code is a violent psychopath.",
-        "Documentation is a love letter you write to your future self.",
-        "Cache invalidation, naming things, and off-by-one errors.",
-        "Git commit -m 'fixed it for real this time'.",
-        "I don't always test my code, but when I do, I do it in production.",
-        "Software is eating the world—make sure it doesn't choke on edge cases.",
-        "One does not simply deploy on a Friday afternoon.",
-        "Hardware eventually fails; software eventually works.",
+        "There are 10 types of people: those who know binary and those who don't.",
         "To understand recursion, one must first understand recursion.",
+        "An experiment without a clean baseline is just an anecdote with charts.",
+        "99 edge cases in the dataset... fix one, 127 new edge cases appear.",
+        "Works on my laptop—let's make it reproducible in a container.",
+        "Every overnight training run teaches patience and humility.",
+        "Half of interdisciplinary research is translating the same idea across two vocabularies.",
+        "LaTeX: where moving one figure sends three tables to the appendix.",
     ],
     "systems": [
+        "All models are wrong, but some are useful. — George Box",
         "Simplicity is prerequisite for reliability. — Edsger Dijkstra",
-        "Talk is cheap. Show me the code. — Linus Torvalds",
+        "A wealth of information creates a poverty of attention. — Herbert Simon",
+        "The purpose of computing is insight, not numbers. — Richard Hamming",
         "Programs must be written for people to read. — Harold Abelson",
+        "Premature optimization is the root of all evil. — Donald Knuth",
+        "Talk is cheap. Show me the code. — Linus Torvalds",
         "Make it work, make it right, make it fast. — Kent Beck",
-        "First, solve the problem. Then, write the code. — John Johnson",
+        "Information is the resolution of uncertainty. — Claude Shannon",
         "Controlling complexity is the essence of computer programming.",
-        "Any fool can write code a computer understands; pros write for humans.",
         "The most dangerous phrase is: 'We've always done it this way.'",
-        "Move fast with stable infrastructure.",
-        "Measure twice, cut once, monitor continuously.",
-    ],
-    "startup": [
-        "Build things people want, then build systems that scale them.",
-        "Distribution and engineering are two halves of the same flywheel.",
-        "Execution speed is a startup's sharpest competitive moat.",
-        "Fall in love with the customer's problem, not your tech stack.",
-        "Leverage comes from code, capital, and clear thinking.",
-        "Small focused teams beat bloated committees every time.",
-        "If everything is P0, nothing is P0.",
+        "Measure twice, model carefully, validate out of sample.",
+        "First, understand the mechanism. Then, write the code.",
         "Clarity of thought precedes clarity of code.",
-        "Good strategy says 'no' to ten good ideas to fund one great one.",
-        "Feedback loops win championships—in ML models and in business.",
-        "Don't mistake motion for progress or features for value.",
-        "Every API is a contract; every product is a promise.",
-        "Low latency isn't just a metric—it's a user experience feature.",
-        "A prototype is worth a thousand pitch-deck slides.",
+    ],
+    "impact": [
+        "Build things people trust, then build systems that scale them.",
+        "Distribution and engineering are two halves of the same flywheel.",
+        "Fall in love with the problem, not your favorite algorithm.",
+        "Feedback loops win championships—in ML models and in organizations.",
+        "Don't mistake motion for progress or benchmarks for real-world value.",
+        "Every API is a contract; every model is an assumption.",
+        "Low latency isn't just a systems metric—it's a human experience feature.",
+        "A working prototype is worth a thousand pitch-deck slides.",
         "Compound interest applies to code quality just like capital.",
-        "Solve for the bottleneck, ignore the noise.",
-        "Strong opinions, weakly held, backed by telemetry.",
-        "Great founders bridge the gap between zero-to-one and one-to-N.",
-        "Elegance is when the design and the business model align.",
-        "Stay curious, ship relentlessly, keep learning.",
+        "Solve for the binding constraint; ignore the noise.",
+        "Strong hypotheses, weakly held, tested against real telemetry.",
+        "Simplicity scales; accidental complexity compounds.",
+        "Ship fast, measure causal impact, retire vanity metrics.",
+        "Stay curious, question assumptions, keep building.",
     ],
 }
 
@@ -152,12 +146,12 @@ DOODLES: list[str] = [
                ||----w |
                ||     ||""",
 
-    # 3. Rubber Duck Debugger
+    # 3. Wise Scholar Owl
     r"""       \
-        \    __
-         \ <(o )___
-            ( ._> /
-             `---'""",
+        \   ,_,
+         \ (O,O)
+           (   )
+           -"-"-""",
 
     # 4. Strategic Chess Knight
     r"""       \
@@ -168,16 +162,47 @@ DOODLES: list[str] = [
            (/     \
             |_____|""",
 
-    # 5. Zen Bonsai Tree
+    # 5. Neural Network
     r"""       \
-        \    ,.,
-         \  (   )
-           (  Y  )
-            \ | /
-           __|_|__
-          |_______|""",
+        \  (o)---(o)
+         \  | \ / | \
+            |  X  |  (o)
+            | / \ | /
+           (o)---(o)""",
 
-    # 6. Espresso & Terminal
+    # 6. Gaussian Bell Curve
+    r"""       \
+        \       _._
+         \     / | \
+              /  |  \
+            _/   |   \_
+          -------u-------""",
+
+    # 7. Market & Impact Chart
+    r"""       \
+        \  |        _*
+         \ |      _/ |
+           |   __/   |
+           | _/  |   |
+           +----------->""",
+
+    # 8. Research Manuscript
+    r"""       \
+        \  .---------.
+         \ | [Paper] |
+           | ======= |
+           | ---- [] |
+           | ======= |
+           '---------'""",
+
+    # 9. Rubber Duck Debugger
+    r"""       \
+        \    __
+         \ <(o )___
+            ( ._> /
+             `---'""",
+
+    # 10. Espresso & Terminal
     r"""       \
         \    ( (
          \    ) )
@@ -186,20 +211,24 @@ DOODLES: list[str] = [
            \      /
             `----'""",
 
-    # 7. Curious Cat
+    # 11. Zen Bonsai Tree
     r"""       \
-        \    /\_/\
-         \  ( o.o )
-             > ^ <""",
+        \    ,.,
+         \  (   )
+           (  Y  )
+            \ | /
+           __|_|__
+          |_______|""",
 
-    # 8. Wise Owl
+    # 12. Binary Decision Tree
     r"""       \
-        \   ,_,
-         \ (O,O)
-           (   )
-           -"-"-""",
+        \     (0)
+         \   /   \
+           (1)   (1)
+           / \   / \
+          0   1 0   1""",
 
-    # 9. Rocket Launch
+    # 13. Rocket Launch
     r"""       \
         \     ^
          \   / \
@@ -208,20 +237,20 @@ DOODLES: list[str] = [
            /_____\
             v v v""",
 
-    # 10. Friendly Bot
+    # 14. Friendly Research Bot
     r"""       \
         \   [o_o]
          \  /|__|\
              d  b""",
 
-    # 11. Hacker Fox
+    # 15. Hacker Fox
     r"""       \
         \  /\   /\
          \ \ \_/ /
            ( o.o )
             > ^ <""",
 
-    # 12. Server Rack
+    # 16. Compute Cluster
     r"""       \
         \  .-------.
          \ |[o] ===|
@@ -229,90 +258,21 @@ DOODLES: list[str] = [
            |[o] ===|
            '-------'""",
 
-    # 13. Astronaut Helmet
-    r"""       \
-        \    .---.
-         \  /     \
-           | (o_o) |
-            \     /
-             '---'""",
-
-    # 14. Strategy Pawn
+    # 17. Strategy Pawn
     r"""       \
         \    (_)
          \   ) (
             (   )
            /_____\ """,
 
-    # 15. Wizard Hat
-    r"""       \
-        \     /\
-         \   /  \
-            / *  \
-          _/______\_ """,
-
-    # 16. Snail (Slow Network)
-    r"""       \
-        \    .----.   @   @
-         \  / .-"-.`.  \v/
-            | | '\ \ \_/ )
-          ,-\ `-.' /.'  /
-         '---`----'----'""",
-
-    # 17. Ghost in the Machine
-    r"""       \
-        \   .-.
-         \ (o o)
-           | O \
-            \   \
-             `~~~'""",
-
-    # 18. Turtle (Steady Progress)
-    r"""       \
-        \    _____     ____
-         \  /     \   |  o |
-           |       |__| ___|
-           |_______|___/
-            |_| |_|""",
-
-    # 19. Trophy / Milestone
-    r"""       \
-        \  .-------.
-         \ |  #1   |
-            \     /
-             `---'
-             _|_|_""",
-
-    # 20. Binary Tree
-    r"""       \
-        \     (0)
-         \   /   \
-           (1)   (1)
-           / \   / \
-          0   1 0   1""",
-
-    # 21. Retro Floppy Disk
-    r"""       \
-        \  .-------.
-         \ | [===] |
-           |       |
-           | .---. |
-           '-'---'-'""",
-
-    # 22. Lightbulb Moment
+    # 18. Lightbulb Insight
     r"""       \
         \    .-.
          \  (   )
              '-'
              |=|""",
 
-    # 23. Koala
-    r"""       \
-        \  {'v'}
-         \ /(   )\
-            ^   ^""",
-
-    # 24. Laptop Workstation
+    # 19. Laptop Workstation
     r"""       \
         \  .--------.
          \ | >_     |
@@ -320,13 +280,43 @@ DOODLES: list[str] = [
           /::::::::::\
           `----------'""",
 
-    # 25. Octopus (Multi-threading)
+    # 20. Octopus (Parallelism)
     r"""       \
         \    .---.
          \  ( o o )
             /`-'-'\
            /| | | |\
           (_|_|_|_|_)""",
+
+    # 21. Steady Turtle
+    r"""       \
+        \    _____     ____
+         \  /     \   |  o |
+           |       |__| ___|
+           |_______|___/
+            |_| |_|""",
+
+    # 22. Curious Cat
+    r"""       \
+        \    /\_/\
+         \  ( o.o )
+             > ^ <""",
+
+    # 23. Compass (Strategy)
+    r"""       \
+        \     N
+         \   /|\
+          W - + - E
+             \|/
+              S""",
+
+    # 24. Milestone Trophy
+    r"""       \
+        \  .-------.
+         \ |  #1   |
+            \     /
+             `---'
+             _|_|_""",
 ]
 
 
@@ -353,7 +343,7 @@ class Scene:
 @dataclass(frozen=True)
 class Config:
     num_scenes: int = 12
-    scene_duration: float = 16.0
+    scene_duration: float = 26.0
     fade_duration: float = 0.2
     type_sec_per_char: float = 0.017
     delete_sec_per_char: float = 0.008
@@ -757,7 +747,7 @@ def render_svg(scenes: list[Scene], cfg: Config) -> str:
     <rect x="1" y="{footer_y}" width="{width - 2}" height="{cfg.footer_height}" fill="#161b22" opacity="0.85" />
     <circle cx="20" cy="{footer_y + 14}" r="3.5" fill="#3fb950" />
     <text x="30" y="{footer_y + 18}" class="footer-accent">zsh</text>
-    <text x="58" y="{footer_y + 18}" class="footer-text">│  utf-8  │  cs × business strategy</text>
+    <text x="58" y="{footer_y + 18}" class="footer-text">│  utf-8  │  cs × business research</text>
     <text x="{width - 20}" y="{footer_y + 18}" text-anchor="end" class="footer-text">{num_scenes} scenes  ·  updated daily</text>
   </g>
 
@@ -784,7 +774,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--duration",
         type=float,
-        default=16.0,
+        default=26.0,
         help="Duration of each scene in seconds.",
     )
     parser.add_argument(

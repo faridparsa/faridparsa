@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="781" height="296" viewBox="0 0 781 296">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="378" viewBox="0 0 680 378">
   <style>
     .card-bg {
-      fill: #0d1117;
+      fill: url(#bg-grad);
       stroke: #30363d;
       stroke-width: 1.5;
     }
@@ -15,2001 +15,1470 @@
       fill: #8b949e;
       font-weight: 500;
     }
-    .quote-highlight {
+    .pill-text {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+    }
+    .prompt-line {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 12.5px;
+      white-space: pre;
+    }
+    .prompt-user { fill: #3fb950; font-weight: 600; }
+    .prompt-sep { fill: #8b949e; }
+    .prompt-dir { fill: #58a6ff; font-weight: 600; }
+    .prompt-cmd { fill: #c9d1d9; }
+    .mono-line {
       font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
       font-size: 14px;
+      white-space: pre;
+    }
+    .quote-text {
       fill: #f0f6fc;
       font-weight: 700;
-      white-space: pre;
     }
-    .ascii-art {
+    .cursor-prompt {
       font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
       font-size: 14px;
       fill: #3fb950;
-      font-weight: 600;
-      white-space: pre;
+      font-weight: 700;
     }
     .cursor {
-      fill: #3fb950;
+      fill: #58a6ff;
       animation: blink 1s step-end infinite;
     }
     @keyframes blink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
+    .progress-bar {
+      fill: url(#progress-grad);
+      animation: sceneProgress 16s linear infinite;
+    }
+    @keyframes sceneProgress {
+      0% { width: 0px; }
+      98% { width: 678px; }
+      100% { width: 0px; }
+    }
+    .footer-text {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 11px;
+      fill: #8b949e;
+    }
+    .footer-accent {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 11px;
+      fill: #c9d1d9;
+      font-weight: 600;
+    }
+    .border-strategy { fill: #388bfd; opacity: 0.9; }
+    .doodle-strategy { fill: #58a6ff; font-weight: 600; }
+    .author-strategy { fill: #58a6ff; font-style: italic; font-weight: 500; opacity: 0.92; }
+    .border-wit { fill: #2ea043; opacity: 0.9; }
+    .doodle-wit { fill: #3fb950; font-weight: 600; }
+    .author-wit { fill: #3fb950; font-style: italic; font-weight: 500; opacity: 0.92; }
+    .border-systems { fill: #a371f7; opacity: 0.9; }
+    .doodle-systems { fill: #d2a8ff; font-weight: 600; }
+    .author-systems { fill: #d2a8ff; font-style: italic; font-weight: 500; opacity: 0.92; }
+    .border-startup { fill: #d29922; opacity: 0.9; }
+    .doodle-startup { fill: #f0b429; font-weight: 600; }
+    .author-startup { fill: #f0b429; font-style: italic; font-weight: 500; opacity: 0.92; }
     .scene-0 {
       opacity: 0;
-      animation: sceneVis-0 400s linear infinite;
+      animation: sceneVis-0 192s linear infinite;
     }
     @keyframes sceneVis-0 {
-      0%, 4.9500% { opacity: 1; }
-      5.0000%, 100% { opacity: 0; }
+      0%, 8.2292% { opacity: 1; }
+      8.3333%, 100% { opacity: 0; }
     }
     .rev-0-0 {
-      animation: typeDel-0-0 400s steps(63, end) infinite;
+      animation: typeDel-0-0 192s steps(53, end) infinite;
     }
     @keyframes typeDel-0-0 {
-      0%, 0.0500% { width: 0px; }
-      0.3335%, 4.7583% { width: 557px; }
-      4.9000%, 100% { width: 0px; }
+      0%, 0.1042% { width: 0px; }
+      0.5734%, 7.9042% { width: 475px; }
+      8.1250%, 100% { width: 0px; }
     }
     .rev-0-1 {
-      animation: typeDel-0-1 400s steps(64, end) infinite;
+      animation: typeDel-0-1 192s steps(54, end) infinite;
     }
     @keyframes typeDel-0-1 {
-      0%, 0.3385% { width: 0px; }
-      0.6265%, 4.6118% { width: 566px; }
-      4.7558%, 100% { width: 0px; }
+      0%, 0.5839% { width: 0px; }
+      1.0620%, 7.6740% { width: 484px; }
+      7.8990%, 100% { width: 0px; }
     }
     .rev-0-2 {
-      animation: typeDel-0-2 400s steps(63, end) infinite;
+      animation: typeDel-0-2 192s steps(54, end) infinite;
     }
     @keyframes typeDel-0-2 {
-      0%, 0.6315% { width: 0px; }
-      0.9150%, 4.4675% { width: 557px; }
-      4.6093%, 100% { width: 0px; }
+      0%, 1.0724% { width: 0px; }
+      1.5505%, 7.4438% { width: 484px; }
+      7.6688%, 100% { width: 0px; }
     }
     .rev-0-3 {
-      animation: typeDel-0-3 400s steps(15, end) infinite;
+      animation: typeDel-0-3 192s steps(53, end) infinite;
     }
     @keyframes typeDel-0-3 {
-      0%, 0.9200% { width: 0px; }
-      0.9875%, 4.4313% { width: 145px; }
-      4.4650%, 100% { width: 0px; }
+      0%, 1.5609% { width: 0px; }
+      2.0302%, 7.2177% { width: 475px; }
+      7.4385%, 100% { width: 0px; }
     }
     .rev-0-4 {
-      animation: typeDel-0-4 400s steps(23, end) infinite;
+      animation: typeDel-0-4 192s steps(8, end) infinite;
     }
     @keyframes typeDel-0-4 {
-      0%, 0.9925% { width: 0px; }
-      1.0960%, 4.3770% { width: 213px; }
-      4.4288%, 100% { width: 0px; }
+      0%, 2.0406% { width: 0px; }
+      2.1115%, 7.1792% { width: 88px; }
+      7.2125%, 100% { width: 0px; }
     }
     .rev-0-5 {
-      animation: typeDel-0-5 400s steps(27, end) infinite;
+      animation: typeDel-0-5 192s steps(18, end) infinite;
     }
     @keyframes typeDel-0-5 {
-      0%, 1.1010% { width: 0px; }
-      1.2225%, 4.3138% { width: 248px; }
-      4.3745%, 100% { width: 0px; }
+      0%, 2.1219% { width: 0px; }
+      2.2812%, 7.0990% { width: 174px; }
+      7.1740%, 100% { width: 0px; }
     }
     .rev-0-6 {
-      animation: typeDel-0-6 400s steps(24, end) infinite;
+      animation: typeDel-0-6 192s steps(18, end) infinite;
     }
     @keyframes typeDel-0-6 {
-      0%, 1.2275% { width: 0px; }
-      1.3355%, 4.2573% { width: 222px; }
-      4.3113%, 100% { width: 0px; }
+      0%, 2.2917% { width: 0px; }
+      2.4510%, 7.0187% { width: 174px; }
+      7.0938%, 100% { width: 0px; }
     }
     .rev-0-7 {
-      animation: typeDel-0-7 400s steps(24, end) infinite;
+      animation: typeDel-0-7 192s steps(18, end) infinite;
     }
     @keyframes typeDel-0-7 {
-      0%, 1.3405% { width: 0px; }
-      1.4485%, 4.2008% { width: 222px; }
-      4.2548%, 100% { width: 0px; }
+      0%, 2.4615% { width: 0px; }
+      2.6208%, 6.9385% { width: 174px; }
+      7.0135%, 100% { width: 0px; }
+    }
+    .rev-0-8 {
+      animation: typeDel-0-8 192s steps(17, end) infinite;
+    }
+    @keyframes typeDel-0-8 {
+      0%, 2.6313% { width: 0px; }
+      2.7818%, 6.8625% { width: 166px; }
+      6.9333%, 100% { width: 0px; }
     }
     .scene-1 {
       opacity: 0;
-      animation: sceneVis-1 400s linear infinite;
+      animation: sceneVis-1 192s linear infinite;
     }
     @keyframes sceneVis-1 {
-      0%, 5.0000% { opacity: 0; }
-      5.0500%, 9.9500% { opacity: 1; }
-      10.0000%, 100% { opacity: 0; }
+      0%, 8.3333% { opacity: 0; }
+      8.4375%, 16.5625% { opacity: 1; }
+      16.6667%, 100% { opacity: 0; }
     }
     .rev-1-0 {
-      animation: typeDel-1-0 400s steps(43, end) infinite;
+      animation: typeDel-1-0 192s steps(55, end) infinite;
     }
     @keyframes typeDel-1-0 {
-      0%, 5.0500% { width: 0px; }
-      5.2435%, 9.8033% { width: 385px; }
-      9.9000%, 100% { width: 0px; }
+      0%, 8.4375% { width: 0px; }
+      8.9245%, 16.2292% { width: 493px; }
+      16.4583%, 100% { width: 0px; }
     }
     .rev-1-1 {
-      animation: typeDel-1-1 400s steps(44, end) infinite;
+      animation: typeDel-1-1 192s steps(56, end) infinite;
     }
     @keyframes typeDel-1-1 {
-      0%, 5.2485% { width: 0px; }
-      5.4465%, 9.7018% { width: 394px; }
-      9.8008%, 100% { width: 0px; }
+      0%, 8.9349% { width: 0px; }
+      9.4307%, 15.9906% { width: 501px; }
+      16.2240%, 100% { width: 0px; }
     }
     .rev-1-2 {
-      animation: typeDel-1-2 400s steps(43, end) infinite;
+      animation: typeDel-1-2 192s steps(56, end) infinite;
     }
     @keyframes typeDel-1-2 {
-      0%, 5.4515% { width: 0px; }
-      5.6450%, 9.6025% { width: 385px; }
-      9.6993%, 100% { width: 0px; }
+      0%, 9.4411% { width: 0px; }
+      9.9370%, 15.7521% { width: 501px; }
+      15.9854%, 100% { width: 0px; }
     }
     .rev-1-3 {
-      animation: typeDel-1-3 400s steps(8, end) infinite;
+      animation: typeDel-1-3 192s steps(55, end) infinite;
     }
     @keyframes typeDel-1-3 {
-      0%, 5.6500% { width: 0px; }
-      5.6860%, 9.5820% { width: 84px; }
-      9.6000%, 100% { width: 0px; }
+      0%, 9.9474% { width: 0px; }
+      10.4344%, 15.5177% { width: 493px; }
+      15.7469%, 100% { width: 0px; }
     }
     .rev-1-4 {
-      animation: typeDel-1-4 400s steps(15, end) infinite;
+      animation: typeDel-1-4 192s steps(8, end) infinite;
     }
     @keyframes typeDel-1-4 {
-      0%, 5.6910% { width: 0px; }
-      5.7585%, 9.5458% { width: 145px; }
-      9.5795%, 100% { width: 0px; }
+      0%, 10.4448% { width: 0px; }
+      10.5156%, 15.4792% { width: 88px; }
+      15.5125%, 100% { width: 0px; }
     }
     .rev-1-5 {
-      animation: typeDel-1-5 400s steps(16, end) infinite;
+      animation: typeDel-1-5 192s steps(16, end) infinite;
     }
     @keyframes typeDel-1-5 {
-      0%, 5.7635% { width: 0px; }
-      5.8355%, 9.5073% { width: 153px; }
-      9.5433%, 100% { width: 0px; }
+      0%, 10.5260% { width: 0px; }
+      10.6677%, 15.4073% { width: 157px; }
+      15.4740%, 100% { width: 0px; }
     }
     .rev-1-6 {
-      animation: typeDel-1-6 400s steps(16, end) infinite;
+      animation: typeDel-1-6 192s steps(17, end) infinite;
     }
     @keyframes typeDel-1-6 {
-      0%, 5.8405% { width: 0px; }
-      5.9125%, 9.4688% { width: 153px; }
-      9.5048%, 100% { width: 0px; }
+      0%, 10.6781% { width: 0px; }
+      10.8286%, 15.3313% { width: 166px; }
+      15.4021%, 100% { width: 0px; }
     }
     .rev-1-7 {
-      animation: typeDel-1-7 400s steps(16, end) infinite;
+      animation: typeDel-1-7 192s steps(17, end) infinite;
     }
     @keyframes typeDel-1-7 {
-      0%, 5.9175% { width: 0px; }
-      5.9895%, 9.4303% { width: 153px; }
-      9.4663%, 100% { width: 0px; }
+      0%, 10.8391% { width: 0px; }
+      10.9896%, 15.2552% { width: 166px; }
+      15.3260%, 100% { width: 0px; }
+    }
+    .rev-1-8 {
+      animation: typeDel-1-8 192s steps(18, end) infinite;
+    }
+    @keyframes typeDel-1-8 {
+      0%, 11.0000% { width: 0px; }
+      11.1594%, 15.1750% { width: 174px; }
+      15.2500%, 100% { width: 0px; }
+    }
+    .rev-1-9 {
+      animation: typeDel-1-9 192s steps(19, end) infinite;
+    }
+    @keyframes typeDel-1-9 {
+      0%, 11.1698% { width: 0px; }
+      11.3380%, 15.0906% { width: 183px; }
+      15.1698%, 100% { width: 0px; }
+    }
+    .rev-1-10 {
+      animation: typeDel-1-10 192s steps(17, end) infinite;
+    }
+    @keyframes typeDel-1-10 {
+      0%, 11.3484% { width: 0px; }
+      11.4990%, 15.0146% { width: 166px; }
+      15.0854%, 100% { width: 0px; }
+    }
+    .rev-1-11 {
+      animation: typeDel-1-11 192s steps(19, end) infinite;
+    }
+    @keyframes typeDel-1-11 {
+      0%, 11.5094% { width: 0px; }
+      11.6776%, 14.9302% { width: 183px; }
+      15.0094%, 100% { width: 0px; }
     }
     .scene-2 {
       opacity: 0;
-      animation: sceneVis-2 400s linear infinite;
+      animation: sceneVis-2 192s linear infinite;
     }
     @keyframes sceneVis-2 {
-      0%, 10.0000% { opacity: 0; }
-      10.0500%, 14.9500% { opacity: 1; }
-      15.0000%, 100% { opacity: 0; }
+      0%, 16.6667% { opacity: 0; }
+      16.7708%, 24.8958% { opacity: 1; }
+      25.0000%, 100% { opacity: 0; }
     }
     .rev-2-0 {
-      animation: typeDel-2-0 400s steps(63, end) infinite;
+      animation: typeDel-2-0 192s steps(51, end) infinite;
     }
     @keyframes typeDel-2-0 {
-      0%, 10.0500% { width: 0px; }
-      10.3335%, 14.7583% { width: 557px; }
-      14.9000%, 100% { width: 0px; }
+      0%, 16.7708% { width: 0px; }
+      17.2224%, 24.5792% { width: 458px; }
+      24.7917%, 100% { width: 0px; }
     }
     .rev-2-1 {
-      animation: typeDel-2-1 400s steps(64, end) infinite;
+      animation: typeDel-2-1 192s steps(52, end) infinite;
     }
     @keyframes typeDel-2-1 {
-      0%, 10.3385% { width: 0px; }
-      10.6265%, 14.6118% { width: 566px; }
-      14.7558%, 100% { width: 0px; }
+      0%, 17.2328% { width: 0px; }
+      17.6932%, 24.3573% { width: 467px; }
+      24.5740%, 100% { width: 0px; }
     }
     .rev-2-2 {
-      animation: typeDel-2-2 400s steps(63, end) infinite;
+      animation: typeDel-2-2 192s steps(51, end) infinite;
     }
     @keyframes typeDel-2-2 {
-      0%, 10.6315% { width: 0px; }
-      10.9150%, 14.4675% { width: 557px; }
-      14.6093%, 100% { width: 0px; }
+      0%, 17.7036% { width: 0px; }
+      18.1552%, 24.1396% { width: 458px; }
+      24.3521%, 100% { width: 0px; }
     }
     .rev-2-3 {
-      animation: typeDel-2-3 400s steps(8, end) infinite;
+      animation: typeDel-2-3 192s steps(8, end) infinite;
     }
     @keyframes typeDel-2-3 {
-      0%, 10.9200% { width: 0px; }
-      10.9560%, 14.4470% { width: 84px; }
-      14.4650%, 100% { width: 0px; }
+      0%, 18.1656% { width: 0px; }
+      18.2365%, 24.1010% { width: 88px; }
+      24.1344%, 100% { width: 0px; }
     }
     .rev-2-4 {
-      animation: typeDel-2-4 400s steps(15, end) infinite;
+      animation: typeDel-2-4 192s steps(18, end) infinite;
     }
     @keyframes typeDel-2-4 {
-      0%, 10.9610% { width: 0px; }
-      11.0285%, 14.4108% { width: 145px; }
-      14.4445%, 100% { width: 0px; }
+      0%, 18.2469% { width: 0px; }
+      18.4062%, 24.0208% { width: 174px; }
+      24.0958%, 100% { width: 0px; }
     }
     .rev-2-5 {
-      animation: typeDel-2-5 400s steps(19, end) infinite;
+      animation: typeDel-2-5 192s steps(19, end) infinite;
     }
     @keyframes typeDel-2-5 {
-      0%, 11.0335% { width: 0px; }
-      11.1190%, 14.3655% { width: 179px; }
-      14.4083%, 100% { width: 0px; }
+      0%, 18.4167% { width: 0px; }
+      18.5849%, 23.9365% { width: 183px; }
+      24.0156%, 100% { width: 0px; }
     }
     .rev-2-6 {
-      animation: typeDel-2-6 400s steps(19, end) infinite;
+      animation: typeDel-2-6 192s steps(20, end) infinite;
     }
     @keyframes typeDel-2-6 {
-      0%, 11.1240% { width: 0px; }
-      11.2095%, 14.3203% { width: 179px; }
-      14.3630%, 100% { width: 0px; }
+      0%, 18.5953% { width: 0px; }
+      18.7724%, 23.8479% { width: 192px; }
+      23.9313%, 100% { width: 0px; }
     }
     .rev-2-7 {
-      animation: typeDel-2-7 400s steps(18, end) infinite;
+      animation: typeDel-2-7 192s steps(19, end) infinite;
     }
     @keyframes typeDel-2-7 {
-      0%, 11.2145% { width: 0px; }
-      11.2955%, 14.2773% { width: 170px; }
-      14.3178%, 100% { width: 0px; }
+      0%, 18.7828% { width: 0px; }
+      18.9510%, 23.7635% { width: 183px; }
+      23.8427%, 100% { width: 0px; }
+    }
+    .rev-2-8 {
+      animation: typeDel-2-8 192s steps(18, end) infinite;
+    }
+    @keyframes typeDel-2-8 {
+      0%, 18.9615% { width: 0px; }
+      19.1208%, 23.6833% { width: 174px; }
+      23.7583%, 100% { width: 0px; }
     }
     .scene-3 {
       opacity: 0;
-      animation: sceneVis-3 400s linear infinite;
+      animation: sceneVis-3 192s linear infinite;
     }
     @keyframes sceneVis-3 {
-      0%, 15.0000% { opacity: 0; }
-      15.0500%, 19.9500% { opacity: 1; }
-      20.0000%, 100% { opacity: 0; }
+      0%, 25.0000% { opacity: 0; }
+      25.1042%, 33.2292% { opacity: 1; }
+      33.3333%, 100% { opacity: 0; }
     }
     .rev-3-0 {
-      animation: typeDel-3-0 400s steps(58, end) infinite;
+      animation: typeDel-3-0 192s steps(57, end) infinite;
     }
     @keyframes typeDel-3-0 {
-      0%, 15.0500% { width: 0px; }
-      15.3110%, 19.7695% { width: 514px; }
-      19.9000%, 100% { width: 0px; }
+      0%, 25.1042% { width: 0px; }
+      25.6089%, 32.8875% { width: 510px; }
+      33.1250%, 100% { width: 0px; }
     }
     .rev-3-1 {
-      animation: typeDel-3-1 400s steps(59, end) infinite;
+      animation: typeDel-3-1 192s steps(58, end) infinite;
     }
     @keyframes typeDel-3-1 {
-      0%, 15.3160% { width: 0px; }
-      15.5815%, 19.6343% { width: 523px; }
-      19.7670%, 100% { width: 0px; }
+      0%, 25.6193% { width: 0px; }
+      26.1328%, 32.6406% { width: 518px; }
+      32.8823%, 100% { width: 0px; }
     }
     .rev-3-2 {
-      animation: typeDel-3-2 400s steps(58, end) infinite;
+      animation: typeDel-3-2 192s steps(58, end) infinite;
     }
     @keyframes typeDel-3-2 {
-      0%, 15.5865% { width: 0px; }
-      15.8475%, 19.5012% { width: 514px; }
-      19.6318%, 100% { width: 0px; }
+      0%, 26.1432% { width: 0px; }
+      26.6568%, 32.3937% { width: 518px; }
+      32.6354%, 100% { width: 0px; }
     }
     .rev-3-3 {
-      animation: typeDel-3-3 400s steps(8, end) infinite;
+      animation: typeDel-3-3 192s steps(57, end) infinite;
     }
     @keyframes typeDel-3-3 {
-      0%, 15.8525% { width: 0px; }
-      15.8885%, 19.4808% { width: 84px; }
-      19.4988%, 100% { width: 0px; }
+      0%, 26.6672% { width: 0px; }
+      27.1719%, 32.1510% { width: 510px; }
+      32.3885%, 100% { width: 0px; }
     }
     .rev-3-4 {
-      animation: typeDel-3-4 400s steps(27, end) infinite;
+      animation: typeDel-3-4 192s steps(8, end) infinite;
     }
     @keyframes typeDel-3-4 {
-      0%, 15.8935% { width: 0px; }
-      16.0150%, 19.4175% { width: 248px; }
-      19.4782%, 100% { width: 0px; }
+      0%, 27.1823% { width: 0px; }
+      27.2531%, 32.1125% { width: 88px; }
+      32.1458%, 100% { width: 0px; }
     }
     .rev-3-5 {
-      animation: typeDel-3-5 400s steps(28, end) infinite;
+      animation: typeDel-3-5 192s steps(15, end) infinite;
     }
     @keyframes typeDel-3-5 {
-      0%, 16.0200% { width: 0px; }
-      16.1460%, 19.3520% { width: 256px; }
-      19.4150%, 100% { width: 0px; }
+      0%, 27.2635% { width: 0px; }
+      27.3964%, 32.0448% { width: 149px; }
+      32.1073%, 100% { width: 0px; }
     }
     .rev-3-6 {
-      animation: typeDel-3-6 400s steps(28, end) infinite;
+      animation: typeDel-3-6 192s steps(19, end) infinite;
     }
     @keyframes typeDel-3-6 {
-      0%, 16.1510% { width: 0px; }
-      16.2770%, 19.2865% { width: 256px; }
-      19.3495%, 100% { width: 0px; }
+      0%, 27.4068% { width: 0px; }
+      27.5750%, 31.9604% { width: 183px; }
+      32.0396%, 100% { width: 0px; }
     }
     .rev-3-7 {
-      animation: typeDel-3-7 400s steps(24, end) infinite;
+      animation: typeDel-3-7 192s steps(19, end) infinite;
     }
     @keyframes typeDel-3-7 {
-      0%, 16.2820% { width: 0px; }
-      16.3900%, 19.2300% { width: 222px; }
-      19.2840%, 100% { width: 0px; }
+      0%, 27.5854% { width: 0px; }
+      27.7536%, 31.8760% { width: 183px; }
+      31.9552%, 100% { width: 0px; }
     }
     .rev-3-8 {
-      animation: typeDel-3-8 400s steps(19, end) infinite;
+      animation: typeDel-3-8 192s steps(18, end) infinite;
     }
     @keyframes typeDel-3-8 {
-      0%, 16.3950% { width: 0px; }
-      16.4805%, 19.1848% { width: 179px; }
-      19.2275%, 100% { width: 0px; }
+      0%, 27.7641% { width: 0px; }
+      27.9234%, 31.7958% { width: 174px; }
+      31.8708%, 100% { width: 0px; }
     }
     .scene-4 {
       opacity: 0;
-      animation: sceneVis-4 400s linear infinite;
+      animation: sceneVis-4 192s linear infinite;
     }
     @keyframes sceneVis-4 {
-      0%, 20.0000% { opacity: 0; }
-      20.0500%, 24.9500% { opacity: 1; }
-      25.0000%, 100% { opacity: 0; }
+      0%, 33.3333% { opacity: 0; }
+      33.4375%, 41.5625% { opacity: 1; }
+      41.6667%, 100% { opacity: 0; }
     }
     .rev-4-0 {
-      animation: typeDel-4-0 400s steps(54, end) infinite;
+      animation: typeDel-4-0 192s steps(59, end) infinite;
     }
     @keyframes typeDel-4-0 {
-      0%, 20.0500% { width: 0px; }
-      20.2930%, 24.7785% { width: 480px; }
-      24.9000%, 100% { width: 0px; }
+      0%, 33.4375% { width: 0px; }
+      33.9599%, 41.2125% { width: 527px; }
+      41.4583%, 100% { width: 0px; }
     }
     .rev-4-1 {
-      animation: typeDel-4-1 400s steps(55, end) infinite;
+      animation: typeDel-4-1 192s steps(60, end) infinite;
     }
     @keyframes typeDel-4-1 {
-      0%, 20.2980% { width: 0px; }
-      20.5455%, 24.6523% { width: 489px; }
-      24.7760%, 100% { width: 0px; }
+      0%, 33.9703% { width: 0px; }
+      34.5016%, 40.9573% { width: 536px; }
+      41.2073%, 100% { width: 0px; }
     }
     .rev-4-2 {
-      animation: typeDel-4-2 400s steps(54, end) infinite;
+      animation: typeDel-4-2 192s steps(60, end) infinite;
     }
     @keyframes typeDel-4-2 {
-      0%, 20.5505% { width: 0px; }
-      20.7935%, 24.5282% { width: 480px; }
-      24.6498%, 100% { width: 0px; }
+      0%, 34.5120% { width: 0px; }
+      35.0432%, 40.7021% { width: 536px; }
+      40.9521%, 100% { width: 0px; }
     }
     .rev-4-3 {
-      animation: typeDel-4-3 400s steps(8, end) infinite;
+      animation: typeDel-4-3 192s steps(59, end) infinite;
     }
     @keyframes typeDel-4-3 {
-      0%, 20.7985% { width: 0px; }
-      20.8345%, 24.5078% { width: 84px; }
-      24.5258%, 100% { width: 0px; }
+      0%, 35.0536% { width: 0px; }
+      35.5760%, 40.4510% { width: 527px; }
+      40.6969%, 100% { width: 0px; }
     }
     .rev-4-4 {
-      animation: typeDel-4-4 400s steps(18, end) infinite;
+      animation: typeDel-4-4 192s steps(8, end) infinite;
     }
     @keyframes typeDel-4-4 {
-      0%, 20.8395% { width: 0px; }
-      20.9205%, 24.4648% { width: 170px; }
-      24.5053%, 100% { width: 0px; }
+      0%, 35.5865% { width: 0px; }
+      35.6573%, 40.4125% { width: 88px; }
+      40.4458%, 100% { width: 0px; }
     }
     .rev-4-5 {
-      animation: typeDel-4-5 400s steps(19, end) infinite;
+      animation: typeDel-4-5 192s steps(17, end) infinite;
     }
     @keyframes typeDel-4-5 {
-      0%, 20.9255% { width: 0px; }
-      21.0110%, 24.4195% { width: 179px; }
-      24.4623%, 100% { width: 0px; }
+      0%, 35.6677% { width: 0px; }
+      35.8182%, 40.3365% { width: 166px; }
+      40.4073%, 100% { width: 0px; }
     }
     .rev-4-6 {
-      animation: typeDel-4-6 400s steps(18, end) infinite;
+      animation: typeDel-4-6 192s steps(18, end) infinite;
     }
     @keyframes typeDel-4-6 {
-      0%, 21.0160% { width: 0px; }
-      21.0970%, 24.3765% { width: 170px; }
-      24.4170%, 100% { width: 0px; }
+      0%, 35.8286% { width: 0px; }
+      35.9880%, 40.2563% { width: 174px; }
+      40.3313%, 100% { width: 0px; }
+    }
+    .rev-4-7 {
+      animation: typeDel-4-7 192s steps(17, end) infinite;
+    }
+    @keyframes typeDel-4-7 {
+      0%, 35.9984% { width: 0px; }
+      36.1490%, 40.1802% { width: 166px; }
+      40.2510%, 100% { width: 0px; }
     }
     .scene-5 {
       opacity: 0;
-      animation: sceneVis-5 400s linear infinite;
+      animation: sceneVis-5 192s linear infinite;
     }
     @keyframes sceneVis-5 {
-      0%, 25.0000% { opacity: 0; }
-      25.0500%, 29.9500% { opacity: 1; }
-      30.0000%, 100% { opacity: 0; }
+      0%, 41.6667% { opacity: 0; }
+      41.7708%, 49.8958% { opacity: 1; }
+      50.0000%, 100% { opacity: 0; }
     }
     .rev-5-0 {
-      animation: typeDel-5-0 400s steps(51, end) infinite;
+      animation: typeDel-5-0 192s steps(37, end) infinite;
     }
     @keyframes typeDel-5-0 {
-      0%, 25.0500% { width: 0px; }
-      25.2795%, 29.7853% { width: 454px; }
-      29.9000%, 100% { width: 0px; }
+      0%, 41.7708% { width: 0px; }
+      42.0984%, 49.6375% { width: 338px; }
+      49.7917%, 100% { width: 0px; }
     }
     .rev-5-1 {
-      animation: typeDel-5-1 400s steps(52, end) infinite;
+      animation: typeDel-5-1 192s steps(38, end) infinite;
     }
     @keyframes typeDel-5-1 {
-      0%, 25.2845% { width: 0px; }
-      25.5185%, 29.6657% { width: 463px; }
-      29.7828%, 100% { width: 0px; }
+      0%, 42.1089% { width: 0px; }
+      42.4453%, 49.4740% { width: 346px; }
+      49.6323%, 100% { width: 0px; }
     }
     .rev-5-2 {
-      animation: typeDel-5-2 400s steps(51, end) infinite;
+      animation: typeDel-5-2 192s steps(37, end) infinite;
     }
     @keyframes typeDel-5-2 {
-      0%, 25.5235% { width: 0px; }
-      25.7530%, 29.5485% { width: 454px; }
-      29.6632%, 100% { width: 0px; }
+      0%, 42.4557% { width: 0px; }
+      42.7833%, 49.3146% { width: 338px; }
+      49.4688%, 100% { width: 0px; }
     }
     .rev-5-3 {
-      animation: typeDel-5-3 400s steps(8, end) infinite;
+      animation: typeDel-5-3 192s steps(8, end) infinite;
     }
     @keyframes typeDel-5-3 {
-      0%, 25.7580% { width: 0px; }
-      25.7940%, 29.5280% { width: 84px; }
-      29.5460%, 100% { width: 0px; }
+      0%, 42.7938% { width: 0px; }
+      42.8646%, 49.2760% { width: 88px; }
+      49.3094%, 100% { width: 0px; }
     }
     .rev-5-4 {
-      animation: typeDel-5-4 400s steps(16, end) infinite;
+      animation: typeDel-5-4 192s steps(17, end) infinite;
     }
     @keyframes typeDel-5-4 {
-      0%, 25.7990% { width: 0px; }
-      25.8710%, 29.4895% { width: 153px; }
-      29.5255%, 100% { width: 0px; }
+      0%, 42.8750% { width: 0px; }
+      43.0255%, 49.2000% { width: 166px; }
+      49.2708%, 100% { width: 0px; }
     }
     .rev-5-5 {
-      animation: typeDel-5-5 400s steps(17, end) infinite;
+      animation: typeDel-5-5 192s steps(18, end) infinite;
     }
     @keyframes typeDel-5-5 {
-      0%, 25.8760% { width: 0px; }
-      25.9525%, 29.4488% { width: 162px; }
-      29.4870%, 100% { width: 0px; }
+      0%, 43.0359% { width: 0px; }
+      43.1953%, 49.1198% { width: 174px; }
+      49.1948%, 100% { width: 0px; }
     }
     .rev-5-6 {
-      animation: typeDel-5-6 400s steps(16, end) infinite;
+      animation: typeDel-5-6 192s steps(20, end) infinite;
     }
     @keyframes typeDel-5-6 {
-      0%, 25.9575% { width: 0px; }
-      26.0295%, 29.4102% { width: 153px; }
-      29.4462%, 100% { width: 0px; }
+      0%, 43.2057% { width: 0px; }
+      43.3828%, 49.0313% { width: 192px; }
+      49.1146%, 100% { width: 0px; }
     }
     .rev-5-7 {
-      animation: typeDel-5-7 400s steps(16, end) infinite;
+      animation: typeDel-5-7 192s steps(20, end) infinite;
     }
     @keyframes typeDel-5-7 {
-      0%, 26.0345% { width: 0px; }
-      26.1065%, 29.3717% { width: 153px; }
-      29.4078%, 100% { width: 0px; }
+      0%, 43.3932% { width: 0px; }
+      43.5703%, 48.9427% { width: 192px; }
+      49.0260%, 100% { width: 0px; }
+    }
+    .rev-5-8 {
+      animation: typeDel-5-8 192s steps(21, end) infinite;
+    }
+    @keyframes typeDel-5-8 {
+      0%, 43.5807% { width: 0px; }
+      43.7667%, 48.8500% { width: 200px; }
+      48.9375%, 100% { width: 0px; }
     }
     .scene-6 {
       opacity: 0;
-      animation: sceneVis-6 400s linear infinite;
+      animation: sceneVis-6 192s linear infinite;
     }
     @keyframes sceneVis-6 {
-      0%, 30.0000% { opacity: 0; }
-      30.0500%, 34.9500% { opacity: 1; }
-      35.0000%, 100% { opacity: 0; }
+      0%, 50.0000% { opacity: 0; }
+      50.1042%, 58.2292% { opacity: 1; }
+      58.3333%, 100% { opacity: 0; }
     }
     .rev-6-0 {
-      animation: typeDel-6-0 400s steps(66, end) infinite;
+      animation: typeDel-6-0 192s steps(60, end) infinite;
     }
     @keyframes typeDel-6-0 {
-      0%, 30.0500% { width: 0px; }
-      30.3470%, 34.7515% { width: 583px; }
-      34.9000%, 100% { width: 0px; }
+      0%, 50.1042% { width: 0px; }
+      50.6354%, 57.8750% { width: 536px; }
+      58.1250%, 100% { width: 0px; }
     }
     .rev-6-1 {
-      animation: typeDel-6-1 400s steps(67, end) infinite;
+      animation: typeDel-6-1 192s steps(61, end) infinite;
     }
     @keyframes typeDel-6-1 {
-      0%, 30.3520% { width: 0px; }
-      30.6535%, 34.5983% { width: 592px; }
-      34.7490%, 100% { width: 0px; }
+      0%, 50.6458% { width: 0px; }
+      51.1859%, 57.6156% { width: 544px; }
+      57.8698%, 100% { width: 0px; }
     }
     .rev-6-2 {
-      animation: typeDel-6-2 400s steps(66, end) infinite;
+      animation: typeDel-6-2 192s steps(61, end) infinite;
     }
     @keyframes typeDel-6-2 {
-      0%, 30.6585% { width: 0px; }
-      30.9555%, 34.4472% { width: 583px; }
-      34.5958%, 100% { width: 0px; }
+      0%, 51.1964% { width: 0px; }
+      51.7365%, 57.3563% { width: 544px; }
+      57.6104%, 100% { width: 0px; }
     }
     .rev-6-3 {
-      animation: typeDel-6-3 400s steps(8, end) infinite;
+      animation: typeDel-6-3 192s steps(60, end) infinite;
     }
     @keyframes typeDel-6-3 {
-      0%, 30.9605% { width: 0px; }
-      30.9965%, 34.4267% { width: 84px; }
-      34.4447%, 100% { width: 0px; }
+      0%, 51.7469% { width: 0px; }
+      52.2781%, 57.1010% { width: 536px; }
+      57.3510%, 100% { width: 0px; }
     }
     .rev-6-4 {
-      animation: typeDel-6-4 400s steps(16, end) infinite;
+      animation: typeDel-6-4 192s steps(8, end) infinite;
     }
     @keyframes typeDel-6-4 {
-      0%, 31.0015% { width: 0px; }
-      31.0735%, 34.3882% { width: 153px; }
-      34.4243%, 100% { width: 0px; }
+      0%, 52.2885% { width: 0px; }
+      52.3594%, 57.0625% { width: 88px; }
+      57.0958%, 100% { width: 0px; }
     }
     .rev-6-5 {
-      animation: typeDel-6-5 400s steps(18, end) infinite;
+      animation: typeDel-6-5 192s steps(15, end) infinite;
     }
     @keyframes typeDel-6-5 {
-      0%, 31.0785% { width: 0px; }
-      31.1595%, 34.3453% { width: 170px; }
-      34.3858%, 100% { width: 0px; }
+      0%, 52.3698% { width: 0px; }
+      52.5026%, 56.9948% { width: 149px; }
+      57.0573%, 100% { width: 0px; }
     }
     .rev-6-6 {
-      animation: typeDel-6-6 400s steps(17, end) infinite;
+      animation: typeDel-6-6 192s steps(16, end) infinite;
     }
     @keyframes typeDel-6-6 {
-      0%, 31.1645% { width: 0px; }
-      31.2410%, 34.3045% { width: 162px; }
-      34.3428%, 100% { width: 0px; }
+      0%, 52.5130% { width: 0px; }
+      52.6547%, 56.9229% { width: 157px; }
+      56.9896%, 100% { width: 0px; }
+    }
+    .rev-6-7 {
+      animation: typeDel-6-7 192s steps(16, end) infinite;
+    }
+    @keyframes typeDel-6-7 {
+      0%, 52.6651% { width: 0px; }
+      52.8068%, 56.8510% { width: 157px; }
+      56.9177%, 100% { width: 0px; }
+    }
+    .rev-6-8 {
+      animation: typeDel-6-8 192s steps(17, end) infinite;
+    }
+    @keyframes typeDel-6-8 {
+      0%, 52.8172% { width: 0px; }
+      52.9677%, 56.7750% { width: 166px; }
+      56.8458%, 100% { width: 0px; }
+    }
+    .rev-6-9 {
+      animation: typeDel-6-9 192s steps(18, end) infinite;
+    }
+    @keyframes typeDel-6-9 {
+      0%, 52.9781% { width: 0px; }
+      53.1375%, 56.6948% { width: 174px; }
+      56.7698%, 100% { width: 0px; }
     }
     .scene-7 {
       opacity: 0;
-      animation: sceneVis-7 400s linear infinite;
+      animation: sceneVis-7 192s linear infinite;
     }
     @keyframes sceneVis-7 {
-      0%, 35.0000% { opacity: 0; }
-      35.0500%, 39.9500% { opacity: 1; }
-      40.0000%, 100% { opacity: 0; }
+      0%, 58.3333% { opacity: 0; }
+      58.4375%, 66.5625% { opacity: 1; }
+      66.6667%, 100% { opacity: 0; }
     }
     .rev-7-0 {
-      animation: typeDel-7-0 400s steps(82, end) infinite;
+      animation: typeDel-7-0 192s steps(53, end) infinite;
     }
     @keyframes typeDel-7-0 {
-      0%, 35.0500% { width: 0px; }
-      35.4190%, 39.7155% { width: 721px; }
-      39.9000%, 100% { width: 0px; }
+      0%, 58.4375% { width: 0px; }
+      58.9068%, 66.2375% { width: 475px; }
+      66.4583%, 100% { width: 0px; }
     }
     .rev-7-1 {
-      animation: typeDel-7-1 400s steps(83, end) infinite;
+      animation: typeDel-7-1 192s steps(54, end) infinite;
     }
     @keyframes typeDel-7-1 {
-      0%, 35.4240% { width: 0px; }
-      35.7975%, 39.5262% { width: 729px; }
-      39.7130%, 100% { width: 0px; }
+      0%, 58.9172% { width: 0px; }
+      59.3953%, 66.0073% { width: 484px; }
+      66.2323%, 100% { width: 0px; }
     }
     .rev-7-2 {
-      animation: typeDel-7-2 400s steps(82, end) infinite;
+      animation: typeDel-7-2 192s steps(54, end) infinite;
     }
     @keyframes typeDel-7-2 {
-      0%, 35.8025% { width: 0px; }
-      36.1715%, 39.3392% { width: 721px; }
-      39.5237%, 100% { width: 0px; }
+      0%, 59.4057% { width: 0px; }
+      59.8839%, 65.7771% { width: 484px; }
+      66.0021%, 100% { width: 0px; }
     }
     .rev-7-3 {
-      animation: typeDel-7-3 400s steps(8, end) infinite;
+      animation: typeDel-7-3 192s steps(53, end) infinite;
     }
     @keyframes typeDel-7-3 {
-      0%, 36.1765% { width: 0px; }
-      36.2125%, 39.3188% { width: 84px; }
-      39.3368%, 100% { width: 0px; }
+      0%, 59.8943% { width: 0px; }
+      60.3635%, 65.5510% { width: 475px; }
+      65.7719%, 100% { width: 0px; }
     }
     .rev-7-4 {
-      animation: typeDel-7-4 400s steps(17, end) infinite;
+      animation: typeDel-7-4 192s steps(8, end) infinite;
     }
     @keyframes typeDel-7-4 {
-      0%, 36.2175% { width: 0px; }
-      36.2940%, 39.2780% { width: 162px; }
-      39.3162%, 100% { width: 0px; }
+      0%, 60.3740% { width: 0px; }
+      60.4448%, 65.5125% { width: 88px; }
+      65.5458%, 100% { width: 0px; }
     }
     .rev-7-5 {
-      animation: typeDel-7-5 400s steps(18, end) infinite;
+      animation: typeDel-7-5 192s steps(16, end) infinite;
     }
     @keyframes typeDel-7-5 {
-      0%, 36.2990% { width: 0px; }
-      36.3800%, 39.2350% { width: 170px; }
-      39.2755%, 100% { width: 0px; }
+      0%, 60.4552% { width: 0px; }
+      60.5969%, 65.4406% { width: 157px; }
+      65.5073%, 100% { width: 0px; }
     }
     .rev-7-6 {
-      animation: typeDel-7-6 400s steps(17, end) infinite;
+      animation: typeDel-7-6 192s steps(16, end) infinite;
     }
     @keyframes typeDel-7-6 {
-      0%, 36.3850% { width: 0px; }
-      36.4615%, 39.1942% { width: 162px; }
-      39.2325%, 100% { width: 0px; }
+      0%, 60.6073% { width: 0px; }
+      60.7490%, 65.3688% { width: 157px; }
+      65.4354%, 100% { width: 0px; }
+    }
+    .rev-7-7 {
+      animation: typeDel-7-7 192s steps(17, end) infinite;
+    }
+    @keyframes typeDel-7-7 {
+      0%, 60.7594% { width: 0px; }
+      60.9099%, 65.2927% { width: 166px; }
+      65.3635%, 100% { width: 0px; }
+    }
+    .rev-7-8 {
+      animation: typeDel-7-8 192s steps(18, end) infinite;
+    }
+    @keyframes typeDel-7-8 {
+      0%, 60.9203% { width: 0px; }
+      61.0797%, 65.2125% { width: 174px; }
+      65.2875%, 100% { width: 0px; }
     }
     .scene-8 {
       opacity: 0;
-      animation: sceneVis-8 400s linear infinite;
+      animation: sceneVis-8 192s linear infinite;
     }
     @keyframes sceneVis-8 {
-      0%, 40.0000% { opacity: 0; }
-      40.0500%, 44.9500% { opacity: 1; }
-      45.0000%, 100% { opacity: 0; }
+      0%, 66.6667% { opacity: 0; }
+      66.7708%, 74.8958% { opacity: 1; }
+      75.0000%, 100% { opacity: 0; }
     }
     .rev-8-0 {
-      animation: typeDel-8-0 400s steps(66, end) infinite;
+      animation: typeDel-8-0 192s steps(57, end) infinite;
     }
     @keyframes typeDel-8-0 {
-      0%, 40.0500% { width: 0px; }
-      40.3470%, 44.7515% { width: 583px; }
-      44.9000%, 100% { width: 0px; }
+      0%, 66.7708% { width: 0px; }
+      67.2755%, 74.5542% { width: 510px; }
+      74.7917%, 100% { width: 0px; }
     }
     .rev-8-1 {
-      animation: typeDel-8-1 400s steps(67, end) infinite;
+      animation: typeDel-8-1 192s steps(58, end) infinite;
     }
     @keyframes typeDel-8-1 {
-      0%, 40.3520% { width: 0px; }
-      40.6535%, 44.5983% { width: 592px; }
-      44.7490%, 100% { width: 0px; }
+      0%, 67.2859% { width: 0px; }
+      67.7995%, 74.3073% { width: 518px; }
+      74.5490%, 100% { width: 0px; }
     }
     .rev-8-2 {
-      animation: typeDel-8-2 400s steps(66, end) infinite;
+      animation: typeDel-8-2 192s steps(58, end) infinite;
     }
     @keyframes typeDel-8-2 {
-      0%, 40.6585% { width: 0px; }
-      40.9555%, 44.4472% { width: 583px; }
-      44.5958%, 100% { width: 0px; }
+      0%, 67.8099% { width: 0px; }
+      68.3234%, 74.0604% { width: 518px; }
+      74.3021%, 100% { width: 0px; }
     }
     .rev-8-3 {
-      animation: typeDel-8-3 400s steps(8, end) infinite;
+      animation: typeDel-8-3 192s steps(57, end) infinite;
     }
     @keyframes typeDel-8-3 {
-      0%, 40.9605% { width: 0px; }
-      40.9965%, 44.4267% { width: 84px; }
-      44.4447%, 100% { width: 0px; }
+      0%, 68.3339% { width: 0px; }
+      68.8385%, 73.8177% { width: 510px; }
+      74.0552%, 100% { width: 0px; }
     }
     .rev-8-4 {
-      animation: typeDel-8-4 400s steps(20, end) infinite;
+      animation: typeDel-8-4 192s steps(8, end) infinite;
     }
     @keyframes typeDel-8-4 {
-      0%, 41.0015% { width: 0px; }
-      41.0915%, 44.3792% { width: 188px; }
-      44.4243%, 100% { width: 0px; }
+      0%, 68.8490% { width: 0px; }
+      68.9198%, 73.7792% { width: 88px; }
+      73.8125%, 100% { width: 0px; }
     }
     .rev-8-5 {
-      animation: typeDel-8-5 400s steps(20, end) infinite;
+      animation: typeDel-8-5 192s steps(15, end) infinite;
     }
     @keyframes typeDel-8-5 {
-      0%, 41.0965% { width: 0px; }
-      41.1865%, 44.3317% { width: 188px; }
-      44.3768%, 100% { width: 0px; }
+      0%, 68.9302% { width: 0px; }
+      69.0630%, 73.7115% { width: 149px; }
+      73.7740%, 100% { width: 0px; }
     }
     .rev-8-6 {
-      animation: typeDel-8-6 400s steps(20, end) infinite;
+      animation: typeDel-8-6 192s steps(16, end) infinite;
     }
     @keyframes typeDel-8-6 {
-      0%, 41.1915% { width: 0px; }
-      41.2815%, 44.2843% { width: 188px; }
-      44.3293%, 100% { width: 0px; }
+      0%, 69.0734% { width: 0px; }
+      69.2151%, 73.6396% { width: 157px; }
+      73.7063%, 100% { width: 0px; }
     }
     .rev-8-7 {
-      animation: typeDel-8-7 400s steps(20, end) infinite;
+      animation: typeDel-8-7 192s steps(17, end) infinite;
     }
     @keyframes typeDel-8-7 {
-      0%, 41.2865% { width: 0px; }
-      41.3765%, 44.2368% { width: 188px; }
-      44.2818%, 100% { width: 0px; }
+      0%, 69.2255% { width: 0px; }
+      69.3760%, 73.5635% { width: 166px; }
+      73.6344%, 100% { width: 0px; }
     }
     .rev-8-8 {
-      animation: typeDel-8-8 400s steps(20, end) infinite;
+      animation: typeDel-8-8 192s steps(17, end) infinite;
     }
     @keyframes typeDel-8-8 {
-      0%, 41.3815% { width: 0px; }
-      41.4715%, 44.1893% { width: 188px; }
-      44.2343%, 100% { width: 0px; }
+      0%, 69.3865% { width: 0px; }
+      69.5370%, 73.4875% { width: 166px; }
+      73.5583%, 100% { width: 0px; }
+    }
+    .rev-8-9 {
+      animation: typeDel-8-9 192s steps(18, end) infinite;
+    }
+    @keyframes typeDel-8-9 {
+      0%, 69.5474% { width: 0px; }
+      69.7068%, 73.4073% { width: 174px; }
+      73.4823%, 100% { width: 0px; }
+    }
+    .rev-8-10 {
+      animation: typeDel-8-10 192s steps(17, end) infinite;
+    }
+    @keyframes typeDel-8-10 {
+      0%, 69.7172% { width: 0px; }
+      69.8677%, 73.3313% { width: 166px; }
+      73.4021%, 100% { width: 0px; }
     }
     .scene-9 {
       opacity: 0;
-      animation: sceneVis-9 400s linear infinite;
+      animation: sceneVis-9 192s linear infinite;
     }
     @keyframes sceneVis-9 {
-      0%, 45.0000% { opacity: 0; }
-      45.0500%, 49.9500% { opacity: 1; }
-      50.0000%, 100% { opacity: 0; }
+      0%, 75.0000% { opacity: 0; }
+      75.1042%, 83.2292% { opacity: 1; }
+      83.3333%, 100% { opacity: 0; }
     }
     .rev-9-0 {
-      animation: typeDel-9-0 400s steps(48, end) infinite;
+      animation: typeDel-9-0 192s steps(47, end) infinite;
     }
     @keyframes typeDel-9-0 {
-      0%, 45.0500% { width: 0px; }
-      45.2660%, 49.7920% { width: 428px; }
-      49.9000%, 100% { width: 0px; }
+      0%, 75.1042% { width: 0px; }
+      75.5203%, 82.9292% { width: 424px; }
+      83.1250%, 100% { width: 0px; }
     }
     .rev-9-1 {
-      animation: typeDel-9-1 400s steps(49, end) infinite;
+      animation: typeDel-9-1 192s steps(48, end) infinite;
     }
     @keyframes typeDel-9-1 {
-      0%, 45.2710% { width: 0px; }
-      45.4915%, 49.6793% { width: 437px; }
-      49.7895%, 100% { width: 0px; }
+      0%, 75.5307% { width: 0px; }
+      75.9557%, 82.7240% { width: 432px; }
+      82.9240%, 100% { width: 0px; }
     }
     .rev-9-2 {
-      animation: typeDel-9-2 400s steps(48, end) infinite;
+      animation: typeDel-9-2 192s steps(48, end) infinite;
     }
     @keyframes typeDel-9-2 {
-      0%, 45.4965% { width: 0px; }
-      45.7125%, 49.5688% { width: 428px; }
-      49.6767%, 100% { width: 0px; }
+      0%, 75.9661% { width: 0px; }
+      76.3911%, 82.5187% { width: 432px; }
+      82.7188%, 100% { width: 0px; }
     }
     .rev-9-3 {
-      animation: typeDel-9-3 400s steps(8, end) infinite;
+      animation: typeDel-9-3 192s steps(47, end) infinite;
     }
     @keyframes typeDel-9-3 {
-      0%, 45.7175% { width: 0px; }
-      45.7535%, 49.5483% { width: 84px; }
-      49.5662%, 100% { width: 0px; }
+      0%, 76.4016% { width: 0px; }
+      76.8177%, 82.3177% { width: 424px; }
+      82.5135%, 100% { width: 0px; }
     }
     .rev-9-4 {
-      animation: typeDel-9-4 400s steps(18, end) infinite;
+      animation: typeDel-9-4 192s steps(8, end) infinite;
     }
     @keyframes typeDel-9-4 {
-      0%, 45.7585% { width: 0px; }
-      45.8395%, 49.5053% { width: 170px; }
-      49.5457%, 100% { width: 0px; }
+      0%, 76.8281% { width: 0px; }
+      76.8990%, 82.2792% { width: 88px; }
+      82.3125%, 100% { width: 0px; }
     }
     .rev-9-5 {
-      animation: typeDel-9-5 400s steps(19, end) infinite;
+      animation: typeDel-9-5 192s steps(20, end) infinite;
     }
     @keyframes typeDel-9-5 {
-      0%, 45.8445% { width: 0px; }
-      45.9300%, 49.4600% { width: 179px; }
-      49.5027%, 100% { width: 0px; }
+      0%, 76.9094% { width: 0px; }
+      77.0865%, 82.1906% { width: 192px; }
+      82.2740%, 100% { width: 0px; }
     }
     .rev-9-6 {
-      animation: typeDel-9-6 400s steps(20, end) infinite;
+      animation: typeDel-9-6 192s steps(20, end) infinite;
     }
     @keyframes typeDel-9-6 {
-      0%, 45.9350% { width: 0px; }
-      46.0250%, 49.4125% { width: 188px; }
-      49.4575%, 100% { width: 0px; }
+      0%, 77.0969% { width: 0px; }
+      77.2740%, 82.1021% { width: 192px; }
+      82.1854%, 100% { width: 0px; }
     }
     .rev-9-7 {
-      animation: typeDel-9-7 400s steps(19, end) infinite;
+      animation: typeDel-9-7 192s steps(20, end) infinite;
     }
     @keyframes typeDel-9-7 {
-      0%, 46.0300% { width: 0px; }
-      46.1155%, 49.3672% { width: 179px; }
-      49.4100%, 100% { width: 0px; }
+      0%, 77.2844% { width: 0px; }
+      77.4615%, 82.0135% { width: 192px; }
+      82.0969%, 100% { width: 0px; }
     }
     .rev-9-8 {
-      animation: typeDel-9-8 400s steps(18, end) infinite;
+      animation: typeDel-9-8 192s steps(20, end) infinite;
     }
     @keyframes typeDel-9-8 {
-      0%, 46.1205% { width: 0px; }
-      46.2015%, 49.3242% { width: 170px; }
-      49.3648%, 100% { width: 0px; }
+      0%, 77.4719% { width: 0px; }
+      77.6490%, 81.9250% { width: 192px; }
+      82.0083%, 100% { width: 0px; }
+    }
+    .rev-9-9 {
+      animation: typeDel-9-9 192s steps(20, end) infinite;
+    }
+    @keyframes typeDel-9-9 {
+      0%, 77.6594% { width: 0px; }
+      77.8365%, 81.8365% { width: 192px; }
+      81.9198%, 100% { width: 0px; }
     }
     .scene-10 {
       opacity: 0;
-      animation: sceneVis-10 400s linear infinite;
+      animation: sceneVis-10 192s linear infinite;
     }
     @keyframes sceneVis-10 {
-      0%, 50.0000% { opacity: 0; }
-      50.0500%, 54.9500% { opacity: 1; }
-      55.0000%, 100% { opacity: 0; }
+      0%, 83.3333% { opacity: 0; }
+      83.4375%, 91.5625% { opacity: 1; }
+      91.6667%, 100% { opacity: 0; }
     }
     .rev-10-0 {
-      animation: typeDel-10-0 400s steps(56, end) infinite;
+      animation: typeDel-10-0 192s steps(54, end) infinite;
     }
     @keyframes typeDel-10-0 {
-      0%, 50.0500% { width: 0px; }
-      50.3020%, 54.7740% { width: 497px; }
-      54.9000%, 100% { width: 0px; }
+      0%, 83.4375% { width: 0px; }
+      83.9156%, 91.2333% { width: 484px; }
+      91.4583%, 100% { width: 0px; }
     }
     .rev-10-1 {
-      animation: typeDel-10-1 400s steps(57, end) infinite;
+      animation: typeDel-10-1 192s steps(55, end) infinite;
     }
     @keyframes typeDel-10-1 {
-      0%, 50.3070% { width: 0px; }
-      50.5635%, 54.6433% { width: 506px; }
-      54.7715%, 100% { width: 0px; }
+      0%, 83.9260% { width: 0px; }
+      84.4130%, 90.9990% { width: 493px; }
+      91.2281%, 100% { width: 0px; }
     }
     .rev-10-2 {
-      animation: typeDel-10-2 400s steps(56, end) infinite;
+      animation: typeDel-10-2 192s steps(55, end) infinite;
     }
     @keyframes typeDel-10-2 {
-      0%, 50.5685% { width: 0px; }
-      50.8205%, 54.5147% { width: 497px; }
-      54.6407%, 100% { width: 0px; }
+      0%, 84.4234% { width: 0px; }
+      84.9104%, 90.7646% { width: 493px; }
+      90.9938%, 100% { width: 0px; }
     }
     .rev-10-3 {
-      animation: typeDel-10-3 400s steps(8, end) infinite;
+      animation: typeDel-10-3 192s steps(54, end) infinite;
     }
     @keyframes typeDel-10-3 {
-      0%, 50.8255% { width: 0px; }
-      50.8615%, 54.4943% { width: 84px; }
-      54.5123%, 100% { width: 0px; }
+      0%, 84.9208% { width: 0px; }
+      85.3990%, 90.5344% { width: 484px; }
+      90.7594%, 100% { width: 0px; }
     }
     .rev-10-4 {
-      animation: typeDel-10-4 400s steps(21, end) infinite;
+      animation: typeDel-10-4 192s steps(8, end) infinite;
     }
     @keyframes typeDel-10-4 {
-      0%, 50.8665% { width: 0px; }
-      50.9610%, 54.4445% { width: 196px; }
-      54.4918%, 100% { width: 0px; }
+      0%, 85.4094% { width: 0px; }
+      85.4802%, 90.4958% { width: 88px; }
+      90.5292%, 100% { width: 0px; }
     }
     .rev-10-5 {
-      animation: typeDel-10-5 400s steps(21, end) infinite;
+      animation: typeDel-10-5 192s steps(21, end) infinite;
     }
     @keyframes typeDel-10-5 {
-      0%, 50.9660% { width: 0px; }
-      51.0605%, 54.3948% { width: 196px; }
-      54.4420%, 100% { width: 0px; }
+      0%, 85.4906% { width: 0px; }
+      85.6766%, 90.4031% { width: 200px; }
+      90.4906%, 100% { width: 0px; }
     }
     .rev-10-6 {
-      animation: typeDel-10-6 400s steps(21, end) infinite;
+      animation: typeDel-10-6 192s steps(21, end) infinite;
     }
     @keyframes typeDel-10-6 {
-      0%, 51.0655% { width: 0px; }
-      51.1600%, 54.3450% { width: 196px; }
-      54.3922%, 100% { width: 0px; }
+      0%, 85.6870% { width: 0px; }
+      85.8729%, 90.3104% { width: 200px; }
+      90.3979%, 100% { width: 0px; }
     }
     .rev-10-7 {
-      animation: typeDel-10-7 400s steps(22, end) infinite;
+      animation: typeDel-10-7 192s steps(21, end) infinite;
     }
     @keyframes typeDel-10-7 {
-      0%, 51.1650% { width: 0px; }
-      51.2640%, 54.2930% { width: 205px; }
-      54.3425%, 100% { width: 0px; }
+      0%, 85.8833% { width: 0px; }
+      86.0693%, 90.2177% { width: 200px; }
+      90.3052%, 100% { width: 0px; }
     }
     .rev-10-8 {
-      animation: typeDel-10-8 400s steps(22, end) infinite;
+      animation: typeDel-10-8 192s steps(22, end) infinite;
     }
     @keyframes typeDel-10-8 {
-      0%, 51.2690% { width: 0px; }
-      51.3680%, 54.2410% { width: 205px; }
-      54.2905%, 100% { width: 0px; }
+      0%, 86.0797% { width: 0px; }
+      86.2745%, 90.1208% { width: 209px; }
+      90.2125%, 100% { width: 0px; }
+    }
+    .rev-10-9 {
+      animation: typeDel-10-9 192s steps(22, end) infinite;
+    }
+    @keyframes typeDel-10-9 {
+      0%, 86.2849% { width: 0px; }
+      86.4797%, 90.0240% { width: 209px; }
+      90.1156%, 100% { width: 0px; }
     }
     .scene-11 {
       opacity: 0;
-      animation: sceneVis-11 400s linear infinite;
+      animation: sceneVis-11 192s linear infinite;
     }
     @keyframes sceneVis-11 {
-      0%, 55.0000% { opacity: 0; }
-      55.0500%, 59.9500% { opacity: 1; }
-      60.0000%, 100% { opacity: 0; }
-    }
-    .rev-11-0 {
-      animation: typeDel-11-0 400s steps(65, end) infinite;
-    }
-    @keyframes typeDel-11-0 {
-      0%, 55.0500% { width: 0px; }
-      55.3425%, 59.7537% { width: 575px; }
-      59.9000%, 100% { width: 0px; }
-    }
-    .rev-11-1 {
-      animation: typeDel-11-1 400s steps(66, end) infinite;
-    }
-    @keyframes typeDel-11-1 {
-      0%, 55.3475% { width: 0px; }
-      55.6445%, 59.6028% { width: 583px; }
-      59.7512%, 100% { width: 0px; }
-    }
-    .rev-11-2 {
-      animation: typeDel-11-2 400s steps(65, end) infinite;
-    }
-    @keyframes typeDel-11-2 {
-      0%, 55.6495% { width: 0px; }
-      55.9420%, 59.4540% { width: 575px; }
-      59.6003%, 100% { width: 0px; }
-    }
-    .rev-11-3 {
-      animation: typeDel-11-3 400s steps(8, end) infinite;
-    }
-    @keyframes typeDel-11-3 {
-      0%, 55.9470% { width: 0px; }
-      55.9830%, 59.4335% { width: 84px; }
-      59.4515%, 100% { width: 0px; }
-    }
-    .rev-11-4 {
-      animation: typeDel-11-4 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-11-4 {
-      0%, 55.9880% { width: 0px; }
-      56.0645%, 59.3927% { width: 162px; }
-      59.4310%, 100% { width: 0px; }
-    }
-    .rev-11-5 {
-      animation: typeDel-11-5 400s steps(18, end) infinite;
-    }
-    @keyframes typeDel-11-5 {
-      0%, 56.0695% { width: 0px; }
-      56.1505%, 59.3498% { width: 170px; }
-      59.3903%, 100% { width: 0px; }
-    }
-    .rev-11-6 {
-      animation: typeDel-11-6 400s steps(20, end) infinite;
-    }
-    @keyframes typeDel-11-6 {
-      0%, 56.1555% { width: 0px; }
-      56.2455%, 59.3023% { width: 188px; }
-      59.3473%, 100% { width: 0px; }
-    }
-    .rev-11-7 {
-      animation: typeDel-11-7 400s steps(20, end) infinite;
-    }
-    @keyframes typeDel-11-7 {
-      0%, 56.2505% { width: 0px; }
-      56.3405%, 59.2548% { width: 188px; }
-      59.2998%, 100% { width: 0px; }
-    }
-    .rev-11-8 {
-      animation: typeDel-11-8 400s steps(21, end) infinite;
-    }
-    @keyframes typeDel-11-8 {
-      0%, 56.3455% { width: 0px; }
-      56.4400%, 59.2050% { width: 196px; }
-      59.2523%, 100% { width: 0px; }
-    }
-    .scene-12 {
-      opacity: 0;
-      animation: sceneVis-12 400s linear infinite;
-    }
-    @keyframes sceneVis-12 {
-      0%, 60.0000% { opacity: 0; }
-      60.0500%, 64.9500% { opacity: 1; }
-      65.0000%, 100% { opacity: 0; }
-    }
-    .rev-12-0 {
-      animation: typeDel-12-0 400s steps(47, end) infinite;
-    }
-    @keyframes typeDel-12-0 {
-      0%, 60.0500% { width: 0px; }
-      60.2615%, 64.7943% { width: 420px; }
-      64.9000%, 100% { width: 0px; }
-    }
-    .rev-12-1 {
-      animation: typeDel-12-1 400s steps(48, end) infinite;
-    }
-    @keyframes typeDel-12-1 {
-      0%, 60.2665% { width: 0px; }
-      60.4825%, 64.6838% { width: 428px; }
-      64.7918%, 100% { width: 0px; }
-    }
-    .rev-12-2 {
-      animation: typeDel-12-2 400s steps(47, end) infinite;
-    }
-    @keyframes typeDel-12-2 {
-      0%, 60.4875% { width: 0px; }
-      60.6990%, 64.5755% { width: 420px; }
-      64.6813%, 100% { width: 0px; }
-    }
-    .rev-12-3 {
-      animation: typeDel-12-3 400s steps(8, end) infinite;
-    }
-    @keyframes typeDel-12-3 {
-      0%, 60.7040% { width: 0px; }
-      60.7400%, 64.5550% { width: 84px; }
-      64.5730%, 100% { width: 0px; }
-    }
-    .rev-12-4 {
-      animation: typeDel-12-4 400s steps(27, end) infinite;
-    }
-    @keyframes typeDel-12-4 {
-      0%, 60.7450% { width: 0px; }
-      60.8665%, 64.4917% { width: 248px; }
-      64.5525%, 100% { width: 0px; }
-    }
-    .rev-12-5 {
-      animation: typeDel-12-5 400s steps(26, end) infinite;
-    }
-    @keyframes typeDel-12-5 {
-      0%, 60.8715% { width: 0px; }
-      60.9885%, 64.4308% { width: 239px; }
-      64.4892%, 100% { width: 0px; }
-    }
-    .rev-12-6 {
-      animation: typeDel-12-6 400s steps(26, end) infinite;
-    }
-    @keyframes typeDel-12-6 {
-      0%, 60.9935% { width: 0px; }
-      61.1105%, 64.3697% { width: 239px; }
-      64.4283%, 100% { width: 0px; }
-    }
-    .rev-12-7 {
-      animation: typeDel-12-7 400s steps(25, end) infinite;
-    }
-    @keyframes typeDel-12-7 {
-      0%, 61.1155% { width: 0px; }
-      61.2280%, 64.3110% { width: 231px; }
-      64.3672%, 100% { width: 0px; }
-    }
-    .rev-12-8 {
-      animation: typeDel-12-8 400s steps(24, end) infinite;
-    }
-    @keyframes typeDel-12-8 {
-      0%, 61.2330% { width: 0px; }
-      61.3410%, 64.2545% { width: 222px; }
-      64.3085%, 100% { width: 0px; }
-    }
-    .scene-13 {
-      opacity: 0;
-      animation: sceneVis-13 400s linear infinite;
-    }
-    @keyframes sceneVis-13 {
-      0%, 65.0000% { opacity: 0; }
-      65.0500%, 69.9500% { opacity: 1; }
-      70.0000%, 100% { opacity: 0; }
-    }
-    .rev-13-0 {
-      animation: typeDel-13-0 400s steps(62, end) infinite;
-    }
-    @keyframes typeDel-13-0 {
-      0%, 65.0500% { width: 0px; }
-      65.3290%, 69.7605% { width: 549px; }
-      69.9000%, 100% { width: 0px; }
-    }
-    .rev-13-1 {
-      animation: typeDel-13-1 400s steps(63, end) infinite;
-    }
-    @keyframes typeDel-13-1 {
-      0%, 65.3340% { width: 0px; }
-      65.6175%, 69.6162% { width: 557px; }
-      69.7580%, 100% { width: 0px; }
-    }
-    .rev-13-2 {
-      animation: typeDel-13-2 400s steps(62, end) infinite;
-    }
-    @keyframes typeDel-13-2 {
-      0%, 65.6225% { width: 0px; }
-      65.9015%, 69.4742% { width: 549px; }
-      69.6137%, 100% { width: 0px; }
-    }
-    .rev-13-3 {
-      animation: typeDel-13-3 400s steps(8, end) infinite;
-    }
-    @keyframes typeDel-13-3 {
-      0%, 65.9065% { width: 0px; }
-      65.9425%, 69.4537% { width: 84px; }
-      69.4718%, 100% { width: 0px; }
-    }
-    .rev-13-4 {
-      animation: typeDel-13-4 400s steps(16, end) infinite;
-    }
-    @keyframes typeDel-13-4 {
-      0%, 65.9475% { width: 0px; }
-      66.0195%, 69.4153% { width: 153px; }
-      69.4513%, 100% { width: 0px; }
-    }
-    .rev-13-5 {
-      animation: typeDel-13-5 400s steps(16, end) infinite;
-    }
-    @keyframes typeDel-13-5 {
-      0%, 66.0245% { width: 0px; }
-      66.0965%, 69.3768% { width: 153px; }
-      69.4128%, 100% { width: 0px; }
-    }
-    .rev-13-6 {
-      animation: typeDel-13-6 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-13-6 {
-      0%, 66.1015% { width: 0px; }
-      66.1780%, 69.3360% { width: 162px; }
-      69.3743%, 100% { width: 0px; }
-    }
-    .rev-13-7 {
-      animation: typeDel-13-7 400s steps(18, end) infinite;
-    }
-    @keyframes typeDel-13-7 {
-      0%, 66.1830% { width: 0px; }
-      66.2640%, 69.2930% { width: 170px; }
-      69.3335%, 100% { width: 0px; }
-    }
-    .scene-14 {
-      opacity: 0;
-      animation: sceneVis-14 400s linear infinite;
-    }
-    @keyframes sceneVis-14 {
-      0%, 70.0000% { opacity: 0; }
-      70.0500%, 74.9500% { opacity: 1; }
-      75.0000%, 100% { opacity: 0; }
-    }
-    .rev-14-0 {
-      animation: typeDel-14-0 400s steps(70, end) infinite;
-    }
-    @keyframes typeDel-14-0 {
-      0%, 70.0500% { width: 0px; }
-      70.3650%, 74.7425% { width: 618px; }
-      74.9000%, 100% { width: 0px; }
-    }
-    .rev-14-1 {
-      animation: typeDel-14-1 400s steps(71, end) infinite;
-    }
-    @keyframes typeDel-14-1 {
-      0%, 70.3700% { width: 0px; }
-      70.6895%, 74.5803% { width: 626px; }
-      74.7400%, 100% { width: 0px; }
-    }
-    .rev-14-2 {
-      animation: typeDel-14-2 400s steps(70, end) infinite;
-    }
-    @keyframes typeDel-14-2 {
-      0%, 70.6945% { width: 0px; }
-      71.0095%, 74.4202% { width: 618px; }
-      74.5777%, 100% { width: 0px; }
-    }
-    .rev-14-3 {
-      animation: typeDel-14-3 400s steps(8, end) infinite;
-    }
-    @keyframes typeDel-14-3 {
-      0%, 71.0145% { width: 0px; }
-      71.0505%, 74.3997% { width: 84px; }
-      74.4177%, 100% { width: 0px; }
-    }
-    .rev-14-4 {
-      animation: typeDel-14-4 400s steps(16, end) infinite;
-    }
-    @keyframes typeDel-14-4 {
-      0%, 71.0555% { width: 0px; }
-      71.1275%, 74.3612% { width: 153px; }
-      74.3972%, 100% { width: 0px; }
-    }
-    .rev-14-5 {
-      animation: typeDel-14-5 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-14-5 {
-      0%, 71.1325% { width: 0px; }
-      71.2090%, 74.3205% { width: 162px; }
-      74.3588%, 100% { width: 0px; }
-    }
-    .rev-14-6 {
-      animation: typeDel-14-6 400s steps(18, end) infinite;
-    }
-    @keyframes typeDel-14-6 {
-      0%, 71.2140% { width: 0px; }
-      71.2950%, 74.2775% { width: 170px; }
-      74.3180%, 100% { width: 0px; }
-    }
-    .rev-14-7 {
-      animation: typeDel-14-7 400s steps(20, end) infinite;
-    }
-    @keyframes typeDel-14-7 {
-      0%, 71.3000% { width: 0px; }
-      71.3900%, 74.2300% { width: 188px; }
-      74.2750%, 100% { width: 0px; }
-    }
-    .scene-15 {
-      opacity: 0;
-      animation: sceneVis-15 400s linear infinite;
-    }
-    @keyframes sceneVis-15 {
-      0%, 75.0000% { opacity: 0; }
-      75.0500%, 79.9500% { opacity: 1; }
-      80.0000%, 100% { opacity: 0; }
-    }
-    .rev-15-0 {
-      animation: typeDel-15-0 400s steps(47, end) infinite;
-    }
-    @keyframes typeDel-15-0 {
-      0%, 75.0500% { width: 0px; }
-      75.2615%, 79.7943% { width: 420px; }
-      79.9000%, 100% { width: 0px; }
-    }
-    .rev-15-1 {
-      animation: typeDel-15-1 400s steps(48, end) infinite;
-    }
-    @keyframes typeDel-15-1 {
-      0%, 75.2665% { width: 0px; }
-      75.4825%, 79.6838% { width: 428px; }
-      79.7918%, 100% { width: 0px; }
-    }
-    .rev-15-2 {
-      animation: typeDel-15-2 400s steps(47, end) infinite;
-    }
-    @keyframes typeDel-15-2 {
-      0%, 75.4875% { width: 0px; }
-      75.6990%, 79.5755% { width: 420px; }
-      79.6813%, 100% { width: 0px; }
-    }
-    .rev-15-3 {
-      animation: typeDel-15-3 400s steps(8, end) infinite;
-    }
-    @keyframes typeDel-15-3 {
-      0%, 75.7040% { width: 0px; }
-      75.7400%, 79.5550% { width: 84px; }
-      79.5730%, 100% { width: 0px; }
-    }
-    .rev-15-4 {
-      animation: typeDel-15-4 400s steps(20, end) infinite;
-    }
-    @keyframes typeDel-15-4 {
-      0%, 75.7450% { width: 0px; }
-      75.8350%, 79.5075% { width: 188px; }
-      79.5525%, 100% { width: 0px; }
-    }
-    .rev-15-5 {
-      animation: typeDel-15-5 400s steps(20, end) infinite;
-    }
-    @keyframes typeDel-15-5 {
-      0%, 75.8400% { width: 0px; }
-      75.9300%, 79.4600% { width: 188px; }
-      79.5050%, 100% { width: 0px; }
-    }
-    .rev-15-6 {
-      animation: typeDel-15-6 400s steps(19, end) infinite;
-    }
-    @keyframes typeDel-15-6 {
-      0%, 75.9350% { width: 0px; }
-      76.0205%, 79.4147% { width: 179px; }
-      79.4575%, 100% { width: 0px; }
-    }
-    .rev-15-7 {
-      animation: typeDel-15-7 400s steps(18, end) infinite;
-    }
-    @keyframes typeDel-15-7 {
-      0%, 76.0255% { width: 0px; }
-      76.1065%, 79.3718% { width: 170px; }
-      79.4123%, 100% { width: 0px; }
-    }
-    .rev-15-8 {
-      animation: typeDel-15-8 400s steps(18, end) infinite;
-    }
-    @keyframes typeDel-15-8 {
-      0%, 76.1115% { width: 0px; }
-      76.1925%, 79.3287% { width: 170px; }
-      79.3692%, 100% { width: 0px; }
-    }
-    .scene-16 {
-      opacity: 0;
-      animation: sceneVis-16 400s linear infinite;
-    }
-    @keyframes sceneVis-16 {
-      0%, 80.0000% { opacity: 0; }
-      80.0500%, 84.9500% { opacity: 1; }
-      85.0000%, 100% { opacity: 0; }
-    }
-    .rev-16-0 {
-      animation: typeDel-16-0 400s steps(62, end) infinite;
-    }
-    @keyframes typeDel-16-0 {
-      0%, 80.0500% { width: 0px; }
-      80.3290%, 84.7605% { width: 549px; }
-      84.9000%, 100% { width: 0px; }
-    }
-    .rev-16-1 {
-      animation: typeDel-16-1 400s steps(63, end) infinite;
-    }
-    @keyframes typeDel-16-1 {
-      0%, 80.3340% { width: 0px; }
-      80.6175%, 84.6162% { width: 557px; }
-      84.7580%, 100% { width: 0px; }
-    }
-    .rev-16-2 {
-      animation: typeDel-16-2 400s steps(62, end) infinite;
-    }
-    @keyframes typeDel-16-2 {
-      0%, 80.6225% { width: 0px; }
-      80.9015%, 84.4742% { width: 549px; }
-      84.6137%, 100% { width: 0px; }
-    }
-    .rev-16-3 {
-      animation: typeDel-16-3 400s steps(8, end) infinite;
-    }
-    @keyframes typeDel-16-3 {
-      0%, 80.9065% { width: 0px; }
-      80.9425%, 84.4537% { width: 84px; }
-      84.4718%, 100% { width: 0px; }
-    }
-    .rev-16-4 {
-      animation: typeDel-16-4 400s steps(16, end) infinite;
-    }
-    @keyframes typeDel-16-4 {
-      0%, 80.9475% { width: 0px; }
-      81.0195%, 84.4153% { width: 153px; }
-      84.4513%, 100% { width: 0px; }
-    }
-    .rev-16-5 {
-      animation: typeDel-16-5 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-16-5 {
-      0%, 81.0245% { width: 0px; }
-      81.1010%, 84.3745% { width: 162px; }
-      84.4128%, 100% { width: 0px; }
-    }
-    .rev-16-6 {
-      animation: typeDel-16-6 400s steps(18, end) infinite;
-    }
-    @keyframes typeDel-16-6 {
-      0%, 81.1060% { width: 0px; }
-      81.1870%, 84.3315% { width: 170px; }
-      84.3720%, 100% { width: 0px; }
-    }
-    .rev-16-7 {
-      animation: typeDel-16-7 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-16-7 {
-      0%, 81.1920% { width: 0px; }
-      81.2685%, 84.2908% { width: 162px; }
-      84.3290%, 100% { width: 0px; }
-    }
-    .rev-16-8 {
-      animation: typeDel-16-8 400s steps(18, end) infinite;
-    }
-    @keyframes typeDel-16-8 {
-      0%, 81.2735% { width: 0px; }
-      81.3545%, 84.2477% { width: 170px; }
-      84.2883%, 100% { width: 0px; }
-    }
-    .rev-16-9 {
-      animation: typeDel-16-9 400s steps(19, end) infinite;
-    }
-    @keyframes typeDel-16-9 {
-      0%, 81.3595% { width: 0px; }
-      81.4450%, 84.2025% { width: 179px; }
-      84.2452%, 100% { width: 0px; }
-    }
-    .scene-17 {
-      opacity: 0;
-      animation: sceneVis-17 400s linear infinite;
-    }
-    @keyframes sceneVis-17 {
-      0%, 85.0000% { opacity: 0; }
-      85.0500%, 89.9500% { opacity: 1; }
-      90.0000%, 100% { opacity: 0; }
-    }
-    .rev-17-0 {
-      animation: typeDel-17-0 400s steps(66, end) infinite;
-    }
-    @keyframes typeDel-17-0 {
-      0%, 85.0500% { width: 0px; }
-      85.3470%, 89.7515% { width: 583px; }
-      89.9000%, 100% { width: 0px; }
-    }
-    .rev-17-1 {
-      animation: typeDel-17-1 400s steps(67, end) infinite;
-    }
-    @keyframes typeDel-17-1 {
-      0%, 85.3520% { width: 0px; }
-      85.6535%, 89.5983% { width: 592px; }
-      89.7490%, 100% { width: 0px; }
-    }
-    .rev-17-2 {
-      animation: typeDel-17-2 400s steps(66, end) infinite;
-    }
-    @keyframes typeDel-17-2 {
-      0%, 85.6585% { width: 0px; }
-      85.9555%, 89.4472% { width: 583px; }
-      89.5957%, 100% { width: 0px; }
-    }
-    .rev-17-3 {
-      animation: typeDel-17-3 400s steps(8, end) infinite;
-    }
-    @keyframes typeDel-17-3 {
-      0%, 85.9605% { width: 0px; }
-      85.9965%, 89.4267% { width: 84px; }
-      89.4447%, 100% { width: 0px; }
-    }
-    .rev-17-4 {
-      animation: typeDel-17-4 400s steps(16, end) infinite;
-    }
-    @keyframes typeDel-17-4 {
-      0%, 86.0015% { width: 0px; }
-      86.0735%, 89.3882% { width: 153px; }
-      89.4243%, 100% { width: 0px; }
-    }
-    .rev-17-5 {
-      animation: typeDel-17-5 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-17-5 {
-      0%, 86.0785% { width: 0px; }
-      86.1550%, 89.3475% { width: 162px; }
-      89.3858%, 100% { width: 0px; }
-    }
-    .rev-17-6 {
-      animation: typeDel-17-6 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-17-6 {
-      0%, 86.1600% { width: 0px; }
-      86.2365%, 89.3067% { width: 162px; }
-      89.3450%, 100% { width: 0px; }
-    }
-    .rev-17-7 {
-      animation: typeDel-17-7 400s steps(18, end) infinite;
-    }
-    @keyframes typeDel-17-7 {
-      0%, 86.2415% { width: 0px; }
-      86.3225%, 89.2638% { width: 170px; }
-      89.3042%, 100% { width: 0px; }
-    }
-    .rev-17-8 {
-      animation: typeDel-17-8 400s steps(19, end) infinite;
-    }
-    @keyframes typeDel-17-8 {
-      0%, 86.3275% { width: 0px; }
-      86.4130%, 89.2185% { width: 179px; }
-      89.2613%, 100% { width: 0px; }
-    }
-    .rev-17-9 {
-      animation: typeDel-17-9 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-17-9 {
-      0%, 86.4180% { width: 0px; }
-      86.4945%, 89.1778% { width: 162px; }
-      89.2160%, 100% { width: 0px; }
-    }
-    .rev-17-10 {
-      animation: typeDel-17-10 400s steps(19, end) infinite;
-    }
-    @keyframes typeDel-17-10 {
-      0%, 86.4995% { width: 0px; }
-      86.5850%, 89.1325% { width: 179px; }
-      89.1753%, 100% { width: 0px; }
-    }
-    .scene-18 {
-      opacity: 0;
-      animation: sceneVis-18 400s linear infinite;
-    }
-    @keyframes sceneVis-18 {
-      0%, 90.0000% { opacity: 0; }
-      90.0500%, 94.9500% { opacity: 1; }
-      95.0000%, 100% { opacity: 0; }
-    }
-    .rev-18-0 {
-      animation: typeDel-18-0 400s steps(68, end) infinite;
-    }
-    @keyframes typeDel-18-0 {
-      0%, 90.0500% { width: 0px; }
-      90.3560%, 94.7470% { width: 600px; }
-      94.9000%, 100% { width: 0px; }
-    }
-    .rev-18-1 {
-      animation: typeDel-18-1 400s steps(69, end) infinite;
-    }
-    @keyframes typeDel-18-1 {
-      0%, 90.3610% { width: 0px; }
-      90.6715%, 94.5893% { width: 609px; }
-      94.7445%, 100% { width: 0px; }
-    }
-    .rev-18-2 {
-      animation: typeDel-18-2 400s steps(68, end) infinite;
-    }
-    @keyframes typeDel-18-2 {
-      0%, 90.6765% { width: 0px; }
-      90.9825%, 94.4338% { width: 600px; }
-      94.5867%, 100% { width: 0px; }
-    }
-    .rev-18-3 {
-      animation: typeDel-18-3 400s steps(8, end) infinite;
-    }
-    @keyframes typeDel-18-3 {
-      0%, 90.9875% { width: 0px; }
-      91.0235%, 94.4133% { width: 84px; }
-      94.4313%, 100% { width: 0px; }
-    }
-    .rev-18-4 {
-      animation: typeDel-18-4 400s steps(15, end) infinite;
-    }
-    @keyframes typeDel-18-4 {
-      0%, 91.0285% { width: 0px; }
-      91.0960%, 94.3770% { width: 145px; }
-      94.4108%, 100% { width: 0px; }
-    }
-    .rev-18-5 {
-      animation: typeDel-18-5 400s steps(16, end) infinite;
-    }
-    @keyframes typeDel-18-5 {
-      0%, 91.1010% { width: 0px; }
-      91.1730%, 94.3385% { width: 153px; }
-      94.3745%, 100% { width: 0px; }
-    }
-    .rev-18-6 {
-      animation: typeDel-18-6 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-18-6 {
-      0%, 91.1780% { width: 0px; }
-      91.2545%, 94.2978% { width: 162px; }
-      94.3360%, 100% { width: 0px; }
-    }
-    .rev-18-7 {
-      animation: typeDel-18-7 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-18-7 {
-      0%, 91.2595% { width: 0px; }
-      91.3360%, 94.2570% { width: 162px; }
-      94.2952%, 100% { width: 0px; }
-    }
-    .rev-18-8 {
-      animation: typeDel-18-8 400s steps(18, end) infinite;
-    }
-    @keyframes typeDel-18-8 {
-      0%, 91.3410% { width: 0px; }
-      91.4220%, 94.2140% { width: 170px; }
-      94.2545%, 100% { width: 0px; }
-    }
-    .rev-18-9 {
-      animation: typeDel-18-9 400s steps(17, end) infinite;
-    }
-    @keyframes typeDel-18-9 {
-      0%, 91.4270% { width: 0px; }
-      91.5035%, 94.1732% { width: 162px; }
-      94.2115%, 100% { width: 0px; }
-    }
-    .scene-19 {
-      opacity: 0;
-      animation: sceneVis-19 400s linear infinite;
-    }
-    @keyframes sceneVis-19 {
-      0%, 95.0000% { opacity: 0; }
-      95.0500%, 99.9500% { opacity: 1; }
+      0%, 91.6667% { opacity: 0; }
+      91.7708%, 99.8958% { opacity: 1; }
       100.0000%, 100% { opacity: 0; }
     }
-    .rev-19-0 {
-      animation: typeDel-19-0 400s steps(76, end) infinite;
+    .rev-11-0 {
+      animation: typeDel-11-0 192s steps(54, end) infinite;
     }
-    @keyframes typeDel-19-0 {
-      0%, 95.0500% { width: 0px; }
-      95.3920%, 99.7290% { width: 669px; }
-      99.9000%, 100% { width: 0px; }
+    @keyframes typeDel-11-0 {
+      0%, 91.7708% { width: 0px; }
+      92.2490%, 99.5667% { width: 484px; }
+      99.7917%, 100% { width: 0px; }
     }
-    .rev-19-1 {
-      animation: typeDel-19-1 400s steps(77, end) infinite;
+    .rev-11-1 {
+      animation: typeDel-11-1 192s steps(55, end) infinite;
     }
-    @keyframes typeDel-19-1 {
-      0%, 95.3970% { width: 0px; }
-      95.7435%, 99.5533% { width: 678px; }
-      99.7265%, 100% { width: 0px; }
+    @keyframes typeDel-11-1 {
+      0%, 92.2594% { width: 0px; }
+      92.7464%, 99.3323% { width: 493px; }
+      99.5615%, 100% { width: 0px; }
     }
-    .rev-19-2 {
-      animation: typeDel-19-2 400s steps(76, end) infinite;
+    .rev-11-2 {
+      animation: typeDel-11-2 192s steps(54, end) infinite;
     }
-    @keyframes typeDel-19-2 {
-      0%, 95.7485% { width: 0px; }
-      96.0905%, 99.3798% { width: 669px; }
-      99.5507%, 100% { width: 0px; }
+    @keyframes typeDel-11-2 {
+      0%, 92.7568% { width: 0px; }
+      93.2349%, 99.1021% { width: 484px; }
+      99.3271%, 100% { width: 0px; }
     }
-    .rev-19-3 {
-      animation: typeDel-19-3 400s steps(8, end) infinite;
+    .rev-11-3 {
+      animation: typeDel-11-3 192s steps(8, end) infinite;
     }
-    @keyframes typeDel-19-3 {
-      0%, 96.0955% { width: 0px; }
-      96.1315%, 99.3593% { width: 84px; }
-      99.3773%, 100% { width: 0px; }
+    @keyframes typeDel-11-3 {
+      0%, 93.2453% { width: 0px; }
+      93.3161%, 99.0635% { width: 88px; }
+      99.0969%, 100% { width: 0px; }
     }
-    .rev-19-4 {
-      animation: typeDel-19-4 400s steps(20, end) infinite;
+    .rev-11-4 {
+      animation: typeDel-11-4 192s steps(16, end) infinite;
     }
-    @keyframes typeDel-19-4 {
-      0%, 96.1365% { width: 0px; }
-      96.2265%, 99.3118% { width: 188px; }
-      99.3568%, 100% { width: 0px; }
+    @keyframes typeDel-11-4 {
+      0%, 93.3266% { width: 0px; }
+      93.4682%, 98.9917% { width: 157px; }
+      99.0583%, 100% { width: 0px; }
     }
-    .rev-19-5 {
-      animation: typeDel-19-5 400s steps(20, end) infinite;
+    .rev-11-5 {
+      animation: typeDel-11-5 192s steps(18, end) infinite;
     }
-    @keyframes typeDel-19-5 {
-      0%, 96.2315% { width: 0px; }
-      96.3215%, 99.2643% { width: 188px; }
-      99.3093%, 100% { width: 0px; }
+    @keyframes typeDel-11-5 {
+      0%, 93.4786% { width: 0px; }
+      93.6380%, 98.9115% { width: 174px; }
+      98.9865%, 100% { width: 0px; }
     }
-    .rev-19-6 {
-      animation: typeDel-19-6 400s steps(20, end) infinite;
+    .rev-11-6 {
+      animation: typeDel-11-6 192s steps(19, end) infinite;
     }
-    @keyframes typeDel-19-6 {
-      0%, 96.3265% { width: 0px; }
-      96.4165%, 99.2168% { width: 188px; }
-      99.2618%, 100% { width: 0px; }
+    @keyframes typeDel-11-6 {
+      0%, 93.6484% { width: 0px; }
+      93.8167%, 98.8271% { width: 183px; }
+      98.9062%, 100% { width: 0px; }
     }
-    .rev-19-7 {
-      animation: typeDel-19-7 400s steps(20, end) infinite;
+    .rev-11-7 {
+      animation: typeDel-11-7 192s steps(20, end) infinite;
     }
-    @keyframes typeDel-19-7 {
-      0%, 96.4215% { width: 0px; }
-      96.5115%, 99.1693% { width: 188px; }
-      99.2142%, 100% { width: 0px; }
+    @keyframes typeDel-11-7 {
+      0%, 93.8271% { width: 0px; }
+      94.0042%, 98.7385% { width: 192px; }
+      98.8219%, 100% { width: 0px; }
     }
-    .rev-19-8 {
-      animation: typeDel-19-8 400s steps(20, end) infinite;
+    .rev-11-8 {
+      animation: typeDel-11-8 192s steps(19, end) infinite;
     }
-    @keyframes typeDel-19-8 {
-      0%, 96.5165% { width: 0px; }
-      96.6065%, 99.1218% { width: 188px; }
-      99.1667%, 100% { width: 0px; }
+    @keyframes typeDel-11-8 {
+      0%, 94.0146% { width: 0px; }
+      94.1828%, 98.6542% { width: 183px; }
+      98.7333%, 100% { width: 0px; }
+    }
+    .rev-11-9 {
+      animation: typeDel-11-9 192s steps(19, end) infinite;
+    }
+    @keyframes typeDel-11-9 {
+      0%, 94.1932% { width: 0px; }
+      94.3615%, 98.5698% { width: 183px; }
+      98.6490%, 100% { width: 0px; }
     }
   </style>
 
   <defs>
-    <clipPath id="clip-0-0"><rect class="rev-0-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-0-1"><rect class="rev-0-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-0-2"><rect class="rev-0-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-0-3"><rect class="rev-0-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-0-4"><rect class="rev-0-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-0-5"><rect class="rev-0-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-0-6"><rect class="rev-0-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-0-7"><rect class="rev-0-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-1-0"><rect class="rev-1-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-1-1"><rect class="rev-1-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-1-2"><rect class="rev-1-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-1-3"><rect class="rev-1-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-1-4"><rect class="rev-1-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-1-5"><rect class="rev-1-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-1-6"><rect class="rev-1-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-1-7"><rect class="rev-1-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-2-0"><rect class="rev-2-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-2-1"><rect class="rev-2-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-2-2"><rect class="rev-2-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-2-3"><rect class="rev-2-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-2-4"><rect class="rev-2-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-2-5"><rect class="rev-2-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-2-6"><rect class="rev-2-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-2-7"><rect class="rev-2-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-3-0"><rect class="rev-3-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-3-1"><rect class="rev-3-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-3-2"><rect class="rev-3-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-3-3"><rect class="rev-3-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-3-4"><rect class="rev-3-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-3-5"><rect class="rev-3-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-3-6"><rect class="rev-3-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-3-7"><rect class="rev-3-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-3-8"><rect class="rev-3-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-4-0"><rect class="rev-4-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-4-1"><rect class="rev-4-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-4-2"><rect class="rev-4-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-4-3"><rect class="rev-4-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-4-4"><rect class="rev-4-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-4-5"><rect class="rev-4-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-4-6"><rect class="rev-4-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-5-0"><rect class="rev-5-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-5-1"><rect class="rev-5-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-5-2"><rect class="rev-5-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-5-3"><rect class="rev-5-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-5-4"><rect class="rev-5-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-5-5"><rect class="rev-5-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-5-6"><rect class="rev-5-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-5-7"><rect class="rev-5-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-6-0"><rect class="rev-6-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-6-1"><rect class="rev-6-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-6-2"><rect class="rev-6-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-6-3"><rect class="rev-6-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-6-4"><rect class="rev-6-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-6-5"><rect class="rev-6-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-6-6"><rect class="rev-6-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-7-0"><rect class="rev-7-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-7-1"><rect class="rev-7-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-7-2"><rect class="rev-7-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-7-3"><rect class="rev-7-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-7-4"><rect class="rev-7-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-7-5"><rect class="rev-7-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-7-6"><rect class="rev-7-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-8-0"><rect class="rev-8-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-8-1"><rect class="rev-8-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-8-2"><rect class="rev-8-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-8-3"><rect class="rev-8-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-8-4"><rect class="rev-8-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-8-5"><rect class="rev-8-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-8-6"><rect class="rev-8-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-8-7"><rect class="rev-8-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-8-8"><rect class="rev-8-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-9-0"><rect class="rev-9-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-9-1"><rect class="rev-9-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-9-2"><rect class="rev-9-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-9-3"><rect class="rev-9-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-9-4"><rect class="rev-9-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-9-5"><rect class="rev-9-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-9-6"><rect class="rev-9-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-9-7"><rect class="rev-9-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-9-8"><rect class="rev-9-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-10-0"><rect class="rev-10-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-10-1"><rect class="rev-10-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-10-2"><rect class="rev-10-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-10-3"><rect class="rev-10-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-10-4"><rect class="rev-10-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-10-5"><rect class="rev-10-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-10-6"><rect class="rev-10-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-10-7"><rect class="rev-10-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-10-8"><rect class="rev-10-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-11-0"><rect class="rev-11-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-11-1"><rect class="rev-11-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-11-2"><rect class="rev-11-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-11-3"><rect class="rev-11-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-11-4"><rect class="rev-11-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-11-5"><rect class="rev-11-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-11-6"><rect class="rev-11-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-11-7"><rect class="rev-11-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-11-8"><rect class="rev-11-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-12-0"><rect class="rev-12-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-12-1"><rect class="rev-12-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-12-2"><rect class="rev-12-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-12-3"><rect class="rev-12-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-12-4"><rect class="rev-12-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-12-5"><rect class="rev-12-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-12-6"><rect class="rev-12-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-12-7"><rect class="rev-12-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-12-8"><rect class="rev-12-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-13-0"><rect class="rev-13-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-13-1"><rect class="rev-13-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-13-2"><rect class="rev-13-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-13-3"><rect class="rev-13-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-13-4"><rect class="rev-13-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-13-5"><rect class="rev-13-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-13-6"><rect class="rev-13-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-13-7"><rect class="rev-13-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-14-0"><rect class="rev-14-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-14-1"><rect class="rev-14-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-14-2"><rect class="rev-14-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-14-3"><rect class="rev-14-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-14-4"><rect class="rev-14-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-14-5"><rect class="rev-14-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-14-6"><rect class="rev-14-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-14-7"><rect class="rev-14-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-15-0"><rect class="rev-15-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-15-1"><rect class="rev-15-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-15-2"><rect class="rev-15-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-15-3"><rect class="rev-15-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-15-4"><rect class="rev-15-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-15-5"><rect class="rev-15-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-15-6"><rect class="rev-15-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-15-7"><rect class="rev-15-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-15-8"><rect class="rev-15-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-0"><rect class="rev-16-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-1"><rect class="rev-16-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-2"><rect class="rev-16-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-3"><rect class="rev-16-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-4"><rect class="rev-16-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-5"><rect class="rev-16-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-6"><rect class="rev-16-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-7"><rect class="rev-16-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-8"><rect class="rev-16-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-16-9"><rect class="rev-16-9" x="28" y="227" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-0"><rect class="rev-17-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-1"><rect class="rev-17-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-2"><rect class="rev-17-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-3"><rect class="rev-17-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-4"><rect class="rev-17-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-5"><rect class="rev-17-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-6"><rect class="rev-17-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-7"><rect class="rev-17-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-8"><rect class="rev-17-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-9"><rect class="rev-17-9" x="28" y="227" width="0" height="20" /></clipPath>
-    <clipPath id="clip-17-10"><rect class="rev-17-10" x="28" y="247" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-0"><rect class="rev-18-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-1"><rect class="rev-18-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-2"><rect class="rev-18-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-3"><rect class="rev-18-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-4"><rect class="rev-18-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-5"><rect class="rev-18-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-6"><rect class="rev-18-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-7"><rect class="rev-18-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-8"><rect class="rev-18-8" x="28" y="207" width="0" height="20" /></clipPath>
-    <clipPath id="clip-18-9"><rect class="rev-18-9" x="28" y="227" width="0" height="20" /></clipPath>
-    <clipPath id="clip-19-0"><rect class="rev-19-0" x="28" y="47" width="0" height="20" /></clipPath>
-    <clipPath id="clip-19-1"><rect class="rev-19-1" x="28" y="67" width="0" height="20" /></clipPath>
-    <clipPath id="clip-19-2"><rect class="rev-19-2" x="28" y="87" width="0" height="20" /></clipPath>
-    <clipPath id="clip-19-3"><rect class="rev-19-3" x="28" y="107" width="0" height="20" /></clipPath>
-    <clipPath id="clip-19-4"><rect class="rev-19-4" x="28" y="127" width="0" height="20" /></clipPath>
-    <clipPath id="clip-19-5"><rect class="rev-19-5" x="28" y="147" width="0" height="20" /></clipPath>
-    <clipPath id="clip-19-6"><rect class="rev-19-6" x="28" y="167" width="0" height="20" /></clipPath>
-    <clipPath id="clip-19-7"><rect class="rev-19-7" x="28" y="187" width="0" height="20" /></clipPath>
-    <clipPath id="clip-19-8"><rect class="rev-19-8" x="28" y="207" width="0" height="20" /></clipPath>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#101722" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+
+    <radialGradient id="ambient-glow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.10" />
+      <stop offset="60%" stop-color="#a371f7" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="progress-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="50%" stop-color="#a371f7" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="0.8" fill="#30363d" opacity="0.45" />
+    </pattern>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="678" height="376" rx="12" ry="12" />
+    </clipPath>
+
+    <clipPath id="clip-0-0"><rect class="rev-0-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-0-1"><rect class="rev-0-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-0-2"><rect class="rev-0-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-0-3"><rect class="rev-0-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-0-4"><rect class="rev-0-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-0-5"><rect class="rev-0-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-0-6"><rect class="rev-0-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-0-7"><rect class="rev-0-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-0-8"><rect class="rev-0-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-0"><rect class="rev-1-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-1"><rect class="rev-1-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-2"><rect class="rev-1-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-3"><rect class="rev-1-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-4"><rect class="rev-1-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-5"><rect class="rev-1-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-6"><rect class="rev-1-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-7"><rect class="rev-1-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-8"><rect class="rev-1-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-9"><rect class="rev-1-9" x="32" y="255" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-10"><rect class="rev-1-10" x="32" y="275" width="0" height="20" /></clipPath>
+    <clipPath id="clip-1-11"><rect class="rev-1-11" x="32" y="295" width="0" height="20" /></clipPath>
+    <clipPath id="clip-2-0"><rect class="rev-2-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-2-1"><rect class="rev-2-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-2-2"><rect class="rev-2-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-2-3"><rect class="rev-2-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-2-4"><rect class="rev-2-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-2-5"><rect class="rev-2-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-2-6"><rect class="rev-2-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-2-7"><rect class="rev-2-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-2-8"><rect class="rev-2-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-3-0"><rect class="rev-3-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-3-1"><rect class="rev-3-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-3-2"><rect class="rev-3-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-3-3"><rect class="rev-3-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-3-4"><rect class="rev-3-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-3-5"><rect class="rev-3-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-3-6"><rect class="rev-3-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-3-7"><rect class="rev-3-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-3-8"><rect class="rev-3-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-4-0"><rect class="rev-4-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-4-1"><rect class="rev-4-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-4-2"><rect class="rev-4-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-4-3"><rect class="rev-4-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-4-4"><rect class="rev-4-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-4-5"><rect class="rev-4-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-4-6"><rect class="rev-4-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-4-7"><rect class="rev-4-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-5-0"><rect class="rev-5-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-5-1"><rect class="rev-5-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-5-2"><rect class="rev-5-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-5-3"><rect class="rev-5-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-5-4"><rect class="rev-5-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-5-5"><rect class="rev-5-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-5-6"><rect class="rev-5-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-5-7"><rect class="rev-5-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-5-8"><rect class="rev-5-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-0"><rect class="rev-6-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-1"><rect class="rev-6-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-2"><rect class="rev-6-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-3"><rect class="rev-6-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-4"><rect class="rev-6-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-5"><rect class="rev-6-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-6"><rect class="rev-6-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-7"><rect class="rev-6-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-8"><rect class="rev-6-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-6-9"><rect class="rev-6-9" x="32" y="255" width="0" height="20" /></clipPath>
+    <clipPath id="clip-7-0"><rect class="rev-7-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-7-1"><rect class="rev-7-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-7-2"><rect class="rev-7-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-7-3"><rect class="rev-7-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-7-4"><rect class="rev-7-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-7-5"><rect class="rev-7-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-7-6"><rect class="rev-7-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-7-7"><rect class="rev-7-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-7-8"><rect class="rev-7-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-0"><rect class="rev-8-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-1"><rect class="rev-8-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-2"><rect class="rev-8-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-3"><rect class="rev-8-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-4"><rect class="rev-8-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-5"><rect class="rev-8-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-6"><rect class="rev-8-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-7"><rect class="rev-8-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-8"><rect class="rev-8-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-9"><rect class="rev-8-9" x="32" y="255" width="0" height="20" /></clipPath>
+    <clipPath id="clip-8-10"><rect class="rev-8-10" x="32" y="275" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-0"><rect class="rev-9-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-1"><rect class="rev-9-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-2"><rect class="rev-9-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-3"><rect class="rev-9-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-4"><rect class="rev-9-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-5"><rect class="rev-9-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-6"><rect class="rev-9-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-7"><rect class="rev-9-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-8"><rect class="rev-9-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-9-9"><rect class="rev-9-9" x="32" y="255" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-0"><rect class="rev-10-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-1"><rect class="rev-10-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-2"><rect class="rev-10-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-3"><rect class="rev-10-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-4"><rect class="rev-10-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-5"><rect class="rev-10-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-6"><rect class="rev-10-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-7"><rect class="rev-10-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-8"><rect class="rev-10-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-10-9"><rect class="rev-10-9" x="32" y="255" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-0"><rect class="rev-11-0" x="32" y="75" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-1"><rect class="rev-11-1" x="32" y="95" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-2"><rect class="rev-11-2" x="32" y="115" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-3"><rect class="rev-11-3" x="32" y="135" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-4"><rect class="rev-11-4" x="32" y="155" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-5"><rect class="rev-11-5" x="32" y="175" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-6"><rect class="rev-11-6" x="32" y="195" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-7"><rect class="rev-11-7" x="32" y="215" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-8"><rect class="rev-11-8" x="32" y="235" width="0" height="20" /></clipPath>
+    <clipPath id="clip-11-9"><rect class="rev-11-9" x="32" y="255" width="0" height="20" /></clipPath>
   </defs>
 
-  <rect x="1" y="1" width="779" height="294" rx="12" ry="12" class="card-bg" />
+  <!-- Terminal Window Frame -->
+  <rect x="1" y="1" width="678" height="376" rx="12" ry="12" class="card-bg" />
 
-  <circle cx="22" cy="19" r="5.5" fill="#ff5f56" />
-  <circle cx="40" cy="19" r="5.5" fill="#ffbd2e" />
-  <circle cx="58" cy="19" r="5.5" fill="#27c93f" />
-  <text x="390" y="23" text-anchor="middle" class="header-title">farid@strategy: ~/motd</text>
-  <line x1="1" y1="38" x2="780" y2="38" class="header-line" />
+  <g clip-path="url(#card-clip)">
+    <!-- Subtle Ambient Glow & Dot Grid Texture -->
+    <rect x="1" y="1" width="678" height="376" fill="url(#ambient-glow)" />
+    <rect x="1" y="40" width="678" height="308" fill="url(#dot-grid)" />
 
+    <!-- Header Bar -->
+    <rect x="1" y="1" width="678" height="39" fill="#161b22" opacity="0.72" />
+    <circle cx="22" cy="20" r="5.5" fill="#ff5f56" />
+    <circle cx="40" cy="20" r="5.5" fill="#ffbd2e" />
+    <circle cx="58" cy="20" r="5.5" fill="#27c93f" />
+    <text x="340" y="24" text-anchor="middle" class="header-title">farid@strategy: ~/motd</text>
+    <line x1="1" y1="40" x2="679" y2="40" class="header-line" />
+
+    <!-- Shell Command Line -->
+    <text x="32" y="64" class="prompt-line"><tspan class="prompt-user">farid@strategy</tspan><tspan class="prompt-sep">:</tspan><tspan class="prompt-dir">~/motd</tspan><tspan class="prompt-sep">$ </tspan><tspan class="prompt-cmd">cowsay --random</tspan></text>
+
+    <!-- Animated Scenes -->
   <g class="scene-0">
-    <text x="761" y="23" text-anchor="end" class="header-title">[01/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-0-0)">  _____________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-0-1)"> &lt; Ship fast, measure real user behavior, kill vanity metrics. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-0-2)">  -------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-0-3)">       \   ^__^</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-0-4)">        \  (oo)\_______</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-0-5)">           (__)\       )\/\</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-0-6)">               ||----w |</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-0-7)">               ||     ||</text>
+    <rect x="533" y="11" width="65" height="18" rx="9" fill="#25193a" stroke="#a371f7" stroke-width="0.9" />
+    <text x="565.5" y="23.5" text-anchor="middle" class="pill-text" fill="#d2a8ff">systems</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[01/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-0-0)"><tspan class="border-systems">  ___________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-0-1)"><tspan class="border-systems"> / </tspan><tspan class="quote-text">Controlling complexity is the essence of computer</tspan><tspan class="border-systems"> \</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-0-2)"><tspan class="border-systems"> \ </tspan><tspan class="quote-text">programming.                                     </tspan><tspan class="border-systems"> /</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-0-3)"><tspan class="border-systems">  ---------------------------------------------------</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-0-4)"><tspan class="doodle-systems">       \</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-0-5)"><tspan class="doodle-systems">        \  /\   /\</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-0-6)"><tspan class="doodle-systems">         \ \ \_/ /</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-0-7)"><tspan class="doodle-systems">           ( o.o )</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-0-8)"><tspan class="doodle-systems">            &gt; ^ &lt;</tspan></text>
   </g>
   <g class="scene-1">
-    <text x="761" y="23" text-anchor="end" class="header-title">[02/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-1-0)">  _________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-1-1)"> &lt; Turning caffeine &amp; edge cases into ROI. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-1-2)">  -----------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-1-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-1-4)">        \   ,_,</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-1-5)">         \ (O,O)</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-1-6)">           (   )</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-1-7)">           -&quot;-&quot;-</text>
+    <rect x="526" y="11" width="72" height="18" rx="9" fill="#33260f" stroke="#d29922" stroke-width="0.9" />
+    <text x="562.0" y="23.5" text-anchor="middle" class="pill-text" fill="#f0b429">leverage</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[02/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-1-0)"><tspan class="border-startup">  _____________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-1-1)"><tspan class="border-startup"> / </tspan><tspan class="quote-text">Execution speed is a startup&#x27;s sharpest competitive</tspan><tspan class="border-startup"> \</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-1-2)"><tspan class="border-startup"> \ </tspan><tspan class="quote-text">moat.                                              </tspan><tspan class="border-startup"> /</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-1-3)"><tspan class="border-startup">  -----------------------------------------------------</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-1-4)"><tspan class="doodle-startup">       \</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-1-5)"><tspan class="doodle-startup">        \   .--.</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-1-6)"><tspan class="doodle-startup">           |o_o |</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-1-7)"><tspan class="doodle-startup">           |:_/ |</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-1-8)"><tspan class="doodle-startup">          //   \ \</tspan></text>
+    <text x="32" y="270" class="mono-line" clip-path="url(#clip-1-9)"><tspan class="doodle-startup">         (|     | )</tspan></text>
+    <text x="32" y="290" class="mono-line" clip-path="url(#clip-1-10)"><tspan class="doodle-startup">        /\_   _/\</tspan></text>
+    <text x="32" y="310" class="mono-line" clip-path="url(#clip-1-11)"><tspan class="doodle-startup">        \___)=(___/</tspan></text>
   </g>
   <g class="scene-2">
-    <text x="761" y="23" text-anchor="end" class="header-title">[03/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-2-0)">  _____________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-2-1)"> &lt; Automate the predictable so humans can solve the ambiguous. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-2-2)">  -------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-2-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-2-4)">        \    __</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-2-5)">         \ &lt;(o )___</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-2-6)">            ( ._&gt; /</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-2-7)">             `---&#x27;</text>
+    <rect x="526" y="11" width="72" height="18" rx="9" fill="#33260f" stroke="#d29922" stroke-width="0.9" />
+    <text x="562.0" y="23.5" text-anchor="middle" class="pill-text" fill="#f0b429">leverage</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[03/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-2-0)"><tspan class="border-startup">  _________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-2-1)"><tspan class="border-startup"> &lt; </tspan><tspan class="quote-text">Stay curious, ship relentlessly, keep learning.</tspan><tspan class="border-startup"> &gt;</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-2-2)"><tspan class="border-startup">  -------------------------------------------------</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-2-3)"><tspan class="doodle-startup">       \</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-2-4)"><tspan class="doodle-startup">        \    .---.</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-2-5)"><tspan class="doodle-startup">         \  /     \</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-2-6)"><tspan class="doodle-startup">           | (o_o) |</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-2-7)"><tspan class="doodle-startup">            \     /</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-2-8)"><tspan class="doodle-startup">             &#x27;---&#x27;</tspan></text>
   </g>
   <g class="scene-3">
-    <text x="761" y="23" text-anchor="end" class="header-title">[04/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-3-0)">  ________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-3-1)"> &lt; Leverage comes from code, capital, and clear thinking. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-3-2)">  --------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-3-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-3-4)">        \    _____     ____</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-3-5)">         \  /     \   |  o |</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-3-6)">           |       |__| ___|</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-3-7)">           |_______|___/</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-3-8)">            |_| |_|</text>
+    <rect x="526" y="11" width="72" height="18" rx="9" fill="#33260f" stroke="#d29922" stroke-width="0.9" />
+    <text x="562.0" y="23.5" text-anchor="middle" class="pill-text" fill="#f0b429">leverage</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[04/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-3-0)"><tspan class="border-startup">  _______________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-3-1)"><tspan class="border-startup"> / </tspan><tspan class="quote-text">Good strategy says &#x27;no&#x27; to ten good ideas to fund one</tspan><tspan class="border-startup"> \</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-3-2)"><tspan class="border-startup"> \ </tspan><tspan class="quote-text">great one.                                           </tspan><tspan class="border-startup"> /</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-3-3)"><tspan class="border-startup">  -------------------------------------------------------</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-3-4)"><tspan class="doodle-startup">       \</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-3-5)"><tspan class="doodle-startup">        \    __</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-3-6)"><tspan class="doodle-startup">         \ &lt;(o )___</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-3-7)"><tspan class="doodle-startup">            ( ._&gt; /</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-3-8)"><tspan class="doodle-startup">             `---&#x27;</tspan></text>
   </g>
   <g class="scene-4">
-    <text x="761" y="23" text-anchor="end" class="header-title">[05/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-4-0)">  ____________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-4-1)"> &lt; Strong opinions, weakly held, backed by telemetry. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-4-2)">  ----------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-4-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-4-4)">        \    /\_/\</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-4-5)">         \  ( o.o )</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-4-6)">             &gt; ^ &lt;</text>
+    <rect x="533" y="11" width="65" height="18" rx="9" fill="#112b1c" stroke="#2ea043" stroke-width="0.9" />
+    <text x="565.5" y="23.5" text-anchor="middle" class="pill-text" fill="#3fb950">dev-wit</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[05/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-4-0)"><tspan class="border-wit">  _________________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-4-1)"><tspan class="border-wit"> / </tspan><tspan class="quote-text">Documentation is a love letter you write to your future</tspan><tspan class="border-wit"> \</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-4-2)"><tspan class="border-wit"> \ </tspan><tspan class="quote-text">self.                                                  </tspan><tspan class="border-wit"> /</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-4-3)"><tspan class="border-wit">  ---------------------------------------------------------</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-4-4)"><tspan class="doodle-wit">       \</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-4-5)"><tspan class="doodle-wit">        \   [o_o]</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-4-6)"><tspan class="doodle-wit">         \  /|__|\</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-4-7)"><tspan class="doodle-wit">             d  b</tspan></text>
   </g>
   <g class="scene-5">
-    <text x="761" y="23" text-anchor="end" class="header-title">[06/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-5-0)">  _________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-5-1)"> &lt; Stay curious, ship relentlessly, keep learning. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-5-2)">  -------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-5-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-5-4)">        \    .-.</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-5-5)">         \  (   )</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-5-6)">             &#x27;-&#x27;</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-5-7)">             |=|</text>
+    <rect x="526" y="11" width="72" height="18" rx="9" fill="#12263f" stroke="#388bfd" stroke-width="0.9" />
+    <text x="562.0" y="23.5" text-anchor="middle" class="pill-text" fill="#58a6ff">strategy</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[06/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-5-0)"><tspan class="border-strategy">  ___________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-5-1)"><tspan class="border-strategy"> &lt; </tspan><tspan class="quote-text">There is no place like 127.0.0.1.</tspan><tspan class="border-strategy"> &gt;</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-5-2)"><tspan class="border-strategy">  -----------------------------------</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-5-3)"><tspan class="doodle-strategy">       \</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-5-4)"><tspan class="doodle-strategy">        \     (0)</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-5-5)"><tspan class="doodle-strategy">         \   /   \</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-5-6)"><tspan class="doodle-strategy">           (1)   (1)</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-5-7)"><tspan class="doodle-strategy">           / \   / \</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-5-8)"><tspan class="doodle-strategy">          0   1 0   1</tspan></text>
   </g>
   <g class="scene-6">
-    <text x="761" y="23" text-anchor="end" class="header-title">[07/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-6-0)">  ________________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-6-1)"> &lt; Translating &#x27;can we add AI to this?&#x27; into actual architecture. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-6-2)">  ----------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-6-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-6-4)">        \  {&#x27;v&#x27;}</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-6-5)">         \ /(   )\</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-6-6)">            ^   ^</text>
+    <rect x="533" y="11" width="65" height="18" rx="9" fill="#25193a" stroke="#a371f7" stroke-width="0.9" />
+    <text x="565.5" y="23.5" text-anchor="middle" class="pill-text" fill="#d2a8ff">systems</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[07/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-6-0)"><tspan class="border-systems">  __________________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-6-1)"><tspan class="border-systems"> / </tspan><tspan class="quote-text">The most dangerous phrase is: &#x27;We&#x27;ve always done it this</tspan><tspan class="border-systems"> \</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-6-2)"><tspan class="border-systems"> \ </tspan><tspan class="quote-text">way.&#x27;                                                   </tspan><tspan class="border-systems"> /</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-6-3)"><tspan class="border-systems">  ----------------------------------------------------------</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-6-4)"><tspan class="doodle-systems">       \</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-6-5)"><tspan class="doodle-systems">        \   .-.</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-6-6)"><tspan class="doodle-systems">         \ (o o)</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-6-7)"><tspan class="doodle-systems">           | O \</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-6-8)"><tspan class="doodle-systems">            \   \</tspan></text>
+    <text x="32" y="270" class="mono-line" clip-path="url(#clip-6-9)"><tspan class="doodle-systems">             `~~~&#x27;</tspan></text>
   </g>
   <g class="scene-7">
-    <text x="761" y="23" text-anchor="end" class="header-title">[08/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-7-0)">  ________________________________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-7-1)"> &lt; There are 10 types of people: those who understand binary and those who don&#x27;t. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-7-2)">  --------------------------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-7-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-7-4)">        \   [o_o]</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-7-5)">         \  /|__|\</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-7-6)">             d  b</text>
+    <rect x="533" y="11" width="65" height="18" rx="9" fill="#112b1c" stroke="#2ea043" stroke-width="0.9" />
+    <text x="565.5" y="23.5" text-anchor="middle" class="pill-text" fill="#3fb950">dev-wit</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[08/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-7-0)"><tspan class="border-wit">  ___________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-7-1)"><tspan class="border-wit"> / </tspan><tspan class="quote-text">Cache invalidation, naming things, and off-by-one</tspan><tspan class="border-wit"> \</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-7-2)"><tspan class="border-wit"> \ </tspan><tspan class="quote-text">errors.                                          </tspan><tspan class="border-wit"> /</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-7-3)"><tspan class="border-wit">  ---------------------------------------------------</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-7-4)"><tspan class="doodle-wit">       \</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-7-5)"><tspan class="doodle-wit">        \    (_)</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-7-6)"><tspan class="doodle-wit">         \   ) (</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-7-7)"><tspan class="doodle-wit">            (   )</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-7-8)"><tspan class="doodle-wit">           /_____\</tspan></text>
   </g>
   <g class="scene-8">
-    <text x="761" y="23" text-anchor="end" class="header-title">[09/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-8-0)">  ________________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-8-1)"> &lt; First, solve the problem. Then, write the code. — John Johnson &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-8-2)">  ----------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-8-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-8-4)">        \  .-------.</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-8-5)">         \ |[o] ===|</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-8-6)">           |[o] ===|</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-8-7)">           |[o] ===|</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-8-8)">           &#x27;-------&#x27;</text>
+    <rect x="526" y="11" width="72" height="18" rx="9" fill="#12263f" stroke="#388bfd" stroke-width="0.9" />
+    <text x="562.0" y="23.5" text-anchor="middle" class="pill-text" fill="#58a6ff">strategy</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[09/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-8-0)"><tspan class="border-strategy">  _______________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-8-1)"><tspan class="border-strategy"> / </tspan><tspan class="quote-text">Code is a liability; solving the right problem is the</tspan><tspan class="border-strategy"> \</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-8-2)"><tspan class="border-strategy"> \ </tspan><tspan class="quote-text">asset.                                               </tspan><tspan class="border-strategy"> /</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-8-3)"><tspan class="border-strategy">  -------------------------------------------------------</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-8-4)"><tspan class="doodle-strategy">       \</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-8-5)"><tspan class="doodle-strategy">        \     ^</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-8-6)"><tspan class="doodle-strategy">         \   / \</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-8-7)"><tspan class="doodle-strategy">            |---|</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-8-8)"><tspan class="doodle-strategy">            |   |</tspan></text>
+    <text x="32" y="270" class="mono-line" clip-path="url(#clip-8-9)"><tspan class="doodle-strategy">           /_____\</tspan></text>
+    <text x="32" y="290" class="mono-line" clip-path="url(#clip-8-10)"><tspan class="doodle-strategy">            v v v</tspan></text>
   </g>
   <g class="scene-9">
-    <text x="761" y="23" text-anchor="end" class="header-title">[10/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-9-0)">  ______________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-9-1)"> &lt; Git commit -m &#x27;fixed it for real this time&#x27;. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-9-2)">  ----------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-9-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-9-4)">        \    .---.</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-9-5)">         \  /     \</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-9-6)">           | (o_o) |</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-9-7)">            \     /</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-9-8)">             &#x27;---&#x27;</text>
+    <rect x="533" y="11" width="65" height="18" rx="9" fill="#25193a" stroke="#a371f7" stroke-width="0.9" />
+    <text x="565.5" y="23.5" text-anchor="middle" class="pill-text" fill="#d2a8ff">systems</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[10/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-9-0)"><tspan class="border-systems">  _____________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-9-1)"><tspan class="border-systems"> / </tspan><tspan class="quote-text">Simplicity is prerequisite for reliability.</tspan><tspan class="border-systems"> \</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-9-2)"><tspan class="border-systems"> \ </tspan><tspan class="author-systems">                          — Edsger Dijkstra</tspan><tspan class="border-systems"> /</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-9-3)"><tspan class="border-systems">  ---------------------------------------------</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-9-4)"><tspan class="doodle-systems">       \</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-9-5)"><tspan class="doodle-systems">        \  .-------.</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-9-6)"><tspan class="doodle-systems">         \ |[o] ===|</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-9-7)"><tspan class="doodle-systems">           |[o] ===|</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-9-8)"><tspan class="doodle-systems">           |[o] ===|</tspan></text>
+    <text x="32" y="270" class="mono-line" clip-path="url(#clip-9-9)"><tspan class="doodle-systems">           &#x27;-------&#x27;</tspan></text>
   </g>
   <g class="scene-10">
-    <text x="761" y="23" text-anchor="end" class="header-title">[11/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-10-0)">  ______________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-10-1)"> &lt; Every API is a contract; every product is a promise. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-10-2)">  ------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-10-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-10-4)">        \  .--------.</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-10-5)">         \ | &gt;_     |</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-10-6)">           |________|</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-10-7)">          /::::::::::\</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-10-8)">          `----------&#x27;</text>
+    <rect x="526" y="11" width="72" height="18" rx="9" fill="#12263f" stroke="#388bfd" stroke-width="0.9" />
+    <text x="562.0" y="23.5" text-anchor="middle" class="pill-text" fill="#58a6ff">strategy</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[11/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-10-0)"><tspan class="border-strategy">  ____________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-10-1)"><tspan class="border-strategy"> / </tspan><tspan class="quote-text">Ship fast, measure real user behavior, kill vanity</tspan><tspan class="border-strategy"> \</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-10-2)"><tspan class="border-strategy"> \ </tspan><tspan class="quote-text">metrics.                                          </tspan><tspan class="border-strategy"> /</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-10-3)"><tspan class="border-strategy">  ----------------------------------------------------</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-10-4)"><tspan class="doodle-strategy">       \</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-10-5)"><tspan class="doodle-strategy">        \  .--------.</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-10-6)"><tspan class="doodle-strategy">         \ | &gt;_     |</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-10-7)"><tspan class="doodle-strategy">           |________|</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-10-8)"><tspan class="doodle-strategy">          /::::::::::\</tspan></text>
+    <text x="32" y="270" class="mono-line" clip-path="url(#clip-10-9)"><tspan class="doodle-strategy">          `----------&#x27;</tspan></text>
   </g>
   <g class="scene-11">
-    <text x="761" y="23" text-anchor="end" class="header-title">[12/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-11-0)">  _______________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-11-1)"> &lt; Documentation is a love letter you write to your future self. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-11-2)">  ---------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-11-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-11-4)">        \     (0)</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-11-5)">         \   /   \</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-11-6)">           (1)   (1)</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-11-7)">           / \   / \</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-11-8)">          0   1 0   1</text>
-  </g>
-  <g class="scene-12">
-    <text x="761" y="23" text-anchor="end" class="header-title">[13/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-12-0)">  _____________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-12-1)"> &lt; Solve for the bottleneck, ignore the noise. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-12-2)">  ---------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-12-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-12-4)">        \    .----.   @   @</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-12-5)">         \  / .-&quot;-.`.  \v/</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-12-6)">            | | &#x27;\ \ \_/ )</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-12-7)">          ,-\ `-.&#x27; /.&#x27;  /</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-12-8)">         &#x27;---`----&#x27;----&#x27;</text>
-  </g>
-  <g class="scene-13">
-    <text x="761" y="23" text-anchor="end" class="header-title">[14/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-13-0)">  ____________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-13-1)"> &lt; Your architecture is a mirror of your business priorities. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-13-2)">  ------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-13-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-13-4)">        \    (_)</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-13-5)">         \   ) (</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-13-6)">            (   )</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-13-7)">           /_____\</text>
-  </g>
-  <g class="scene-14">
-    <text x="761" y="23" text-anchor="end" class="header-title">[15/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-14-0)">  ____________________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-14-1)"> &lt; In theory, theory and practice are the same. In prod, they aren&#x27;t. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-14-2)">  --------------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-14-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-14-4)">        \     /\</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-14-5)">         \   /  \</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-14-6)">            / *  \</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-14-7)">          _/______\_</text>
-  </g>
-  <g class="scene-15">
-    <text x="761" y="23" text-anchor="end" class="header-title">[16/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-15-0)">  _____________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-15-1)"> &lt; My code works; I have no idea why. Ship it. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-15-2)">  ---------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-15-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-15-4)">        \  .-------.</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-15-5)">         \ |  #1   |</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-15-6)">            \     /</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-15-7)">             `---&#x27;</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-15-8)">             _|_|_</text>
-  </g>
-  <g class="scene-16">
-    <text x="761" y="23" text-anchor="end" class="header-title">[17/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-16-0)">  ____________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-16-1)"> &lt; Debugging is being the detective in a crime you committed. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-16-2)">  ------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-16-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-16-4)">        \    ,.,</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-16-5)">         \  (   )</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-16-6)">           (  Y  )</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-16-7)">            \ | /</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-16-8)">           __|_|__</text>
-    <text x="28" y="242" class="ascii-art" clip-path="url(#clip-16-9)">          |_______|</text>
-  </g>
-  <g class="scene-17">
-    <text x="761" y="23" text-anchor="end" class="header-title">[18/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-17-0)">  ________________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-17-1)"> &lt; Controlling complexity is the essence of computer programming. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-17-2)">  ----------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-17-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-17-4)">        \   .--.</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-17-5)">           |o_o |</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-17-6)">           |:_/ |</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-17-7)">          //   \ \</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-17-8)">         (|     | )</text>
-    <text x="28" y="242" class="ascii-art" clip-path="url(#clip-17-9)">        /\_   _/\</text>
-    <text x="28" y="262" class="ascii-art" clip-path="url(#clip-17-10)">        \___)=(___/</text>
-  </g>
-  <g class="scene-18">
-    <text x="761" y="23" text-anchor="end" class="header-title">[19/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-18-0)">  __________________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-18-1)"> &lt; Good strategy says &#x27;no&#x27; to ten good ideas to fund one great one. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-18-2)">  ------------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-18-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-18-4)">        \     ^</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-18-5)">         \   / \</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-18-6)">            |---|</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-18-7)">            |   |</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-18-8)">           /_____\</text>
-    <text x="28" y="242" class="ascii-art" clip-path="url(#clip-18-9)">            v v v</text>
-  </g>
-  <g class="scene-19">
-    <text x="761" y="23" text-anchor="end" class="header-title">[20/20]</text>
-    <text x="28" y="62" class="ascii-art" clip-path="url(#clip-19-0)">  __________________________________________________________________________</text>
-    <text x="28" y="82" class="quote-highlight" clip-path="url(#clip-19-1)"> &lt; Product-market fit fixes almost everything; architecture fixes the rest. &gt;</text>
-    <text x="28" y="102" class="ascii-art" clip-path="url(#clip-19-2)">  --------------------------------------------------------------------------</text>
-    <text x="28" y="122" class="ascii-art" clip-path="url(#clip-19-3)">       \</text>
-    <text x="28" y="142" class="ascii-art" clip-path="url(#clip-19-4)">        \  .-------.</text>
-    <text x="28" y="162" class="ascii-art" clip-path="url(#clip-19-5)">         \ | [===] |</text>
-    <text x="28" y="182" class="ascii-art" clip-path="url(#clip-19-6)">           |       |</text>
-    <text x="28" y="202" class="ascii-art" clip-path="url(#clip-19-7)">           | .---. |</text>
-    <text x="28" y="222" class="ascii-art" clip-path="url(#clip-19-8)">           &#x27;-&#x27;---&#x27;-&#x27;</text>
+    <rect x="533" y="11" width="65" height="18" rx="9" fill="#112b1c" stroke="#2ea043" stroke-width="0.9" />
+    <text x="565.5" y="23.5" text-anchor="middle" class="pill-text" fill="#3fb950">dev-wit</text>
+    <text x="660" y="24" text-anchor="end" class="header-title">[12/12]</text>
+    <text x="32" y="90" class="mono-line" clip-path="url(#clip-11-0)"><tspan class="border-wit">  ____________________________________________________</tspan></text>
+    <text x="32" y="110" class="mono-line" clip-path="url(#clip-11-1)"><tspan class="border-wit"> &lt; </tspan><tspan class="quote-text">Works on my machine—let&#x27;s containerize my machine.</tspan><tspan class="border-wit"> &gt;</tspan></text>
+    <text x="32" y="130" class="mono-line" clip-path="url(#clip-11-2)"><tspan class="border-wit">  ----------------------------------------------------</tspan></text>
+    <text x="32" y="150" class="mono-line" clip-path="url(#clip-11-3)"><tspan class="doodle-wit">       \</tspan></text>
+    <text x="32" y="170" class="mono-line" clip-path="url(#clip-11-4)"><tspan class="doodle-wit">        \   (\=,</tspan></text>
+    <text x="32" y="190" class="mono-line" clip-path="url(#clip-11-5)"><tspan class="doodle-wit">         \  //  .\</tspan></text>
+    <text x="32" y="210" class="mono-line" clip-path="url(#clip-11-6)"><tspan class="doodle-wit">           (( \_  \</tspan></text>
+    <text x="32" y="230" class="mono-line" clip-path="url(#clip-11-7)"><tspan class="doodle-wit">            ))  `\_)</tspan></text>
+    <text x="32" y="250" class="mono-line" clip-path="url(#clip-11-8)"><tspan class="doodle-wit">           (/     \</tspan></text>
+    <text x="32" y="270" class="mono-line" clip-path="url(#clip-11-9)"><tspan class="doodle-wit">            |_____|</tspan></text>
   </g>
 
-  <text x="28" y="284" class="ascii-art">$</text>
-  <rect x="42" y="272" width="8" height="15" class="cursor" />
+    <!-- Persistent Blinking Prompt -->
+    <text x="32" y="336" class="cursor-prompt">❯</text>
+    <rect x="48" y="324" width="8" height="15" rx="1.5" class="cursor" />
+
+    <!-- Scene Progress Bar -->
+    <rect x="1" y="348" width="678" height="2" fill="#21262d" />
+    <rect x="1" y="348" width="0" height="2" class="progress-bar" />
+
+    <!-- tmux-style Status Footer -->
+    <rect x="1" y="350" width="678" height="28" fill="#161b22" opacity="0.85" />
+    <circle cx="20" cy="364" r="3.5" fill="#3fb950" />
+    <text x="30" y="368" class="footer-accent">zsh</text>
+    <text x="58" y="368" class="footer-text">│  utf-8  │  cs × business strategy</text>
+    <text x="660" y="368" text-anchor="end" class="footer-text">12 scenes  ·  updated daily</text>
+  </g>
+
+  <!-- Crisp Outer Border on Top -->
+  <rect x="1" y="1" width="678" height="376" rx="12" ry="12" fill="none" stroke="#30363d" stroke-width="1.5" />
 </svg>

@@ -30,5 +30,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/puzzle-dark.svg assets/puzzle-light.svg
+          git add assets/puzzle-dark.svg assets/puzzle-light.svg README.md
           git diff --cached --quiet || (git commit -m "chore: update daily chess study SVG" && git push)

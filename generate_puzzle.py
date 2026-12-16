@@ -11,6 +11,7 @@ from pathlib import Path
 import random
 import re
 import textwrap
+from urllib.parse import urlencode
 
 SVG_NS = "http://www.w3.org/2000/svg"
 
@@ -24,6 +25,23 @@ class Study:
     tag: str
     prompt: str
     key_move: str
+    chess_com_id: int | None = None
+    search_p1: str = ""
+    search_p2: str = ""
+    search_year: int | None = None
+
+    @property
+    def chess_com_url(self) -> str:
+        if self.chess_com_id is not None:
+            return f"https://www.chess.com/games/view/{self.chess_com_id}"
+        params: dict[str, str] = {}
+        if self.search_p1:
+            params["p1"] = self.search_p1
+        if self.search_p2:
+            params["p2"] = self.search_p2
+        if self.search_year is not None:
+            params["year"] = str(self.search_year)
+        return f"https://www.chess.com/games/search?{urlencode(params)}"
 
 
 @dataclass(frozen=True)
@@ -43,6 +61,7 @@ STUDIES: list[Study] = [
         tag="MATE IN 2",
         prompt="White to move · Mate in 2",
         key_move="6. Bxf7+ Ke7 7. Nd5#",
+        search_p1="Legal",
     ),
     Study(
         number=2,
@@ -52,6 +71,7 @@ STUDIES: list[Study] = [
         tag="MATE IN 2",
         prompt="White to move · Mate in 2",
         key_move="22. Qf6+ Nxf6 23. Be7#",
+        chess_com_id=14447443,
     ),
     Study(
         number=3,
@@ -61,6 +81,7 @@ STUDIES: list[Study] = [
         tag="MATE IN 4",
         prompt="White to move · Mate in 4",
         key_move="21. Qxd7+ Kxd7 22. Bf5+ Ke8 23. Bd7+ Kf8 24. Bxe7#",
+        chess_com_id=520,
     ),
     Study(
         number=4,
@@ -70,6 +91,9 @@ STUDIES: list[Study] = [
         tag="MATE IN 2",
         prompt="Black to move · Mate in 2",
         key_move="14... Qxc3+ 15. bxc3 Ba3#",
+        search_p1="Schulder",
+        search_p2="Boden",
+        search_year=1853,
     ),
     Study(
         number=5,
@@ -79,6 +103,9 @@ STUDIES: list[Study] = [
         tag="QUEEN SACRIFICE",
         prompt="Black to move · Find the sacrifice",
         key_move="17... Qxf3!!",
+        search_p1="Louis Paulsen",
+        search_p2="Paul Morphy",
+        search_year=1857,
     ),
     Study(
         number=6,
@@ -88,6 +115,7 @@ STUDIES: list[Study] = [
         tag="MATE IN 2",
         prompt="White to move · Mate in 2",
         key_move="16. Qb8+ Nxb8 17. Rd8#",
+        chess_com_id=765,
     ),
     Study(
         number=7,
@@ -97,6 +125,9 @@ STUDIES: list[Study] = [
         tag="BRILLIANCY",
         prompt="White to move · Strip the kingside",
         key_move="15. Bxh7+ Kxh7 16. Qxh5+ Kg8 17. Bxg7!",
+        search_p1="Emanuel Lasker",
+        search_p2="Bauer",
+        search_year=1889,
     ),
     Study(
         number=8,
@@ -106,6 +137,7 @@ STUDIES: list[Study] = [
         tag="ROOK SACRIFICE",
         prompt="White to move · Unstoppable attack",
         key_move="22. Rxe7+!!",
+        chess_com_id=5146,
     ),
     Study(
         number=9,
@@ -115,6 +147,7 @@ STUDIES: list[Study] = [
         tag="COMBINATION",
         prompt="Black to move · Find the combination",
         key_move="22... Rxc3! 23. gxh4 Rd2!!",
+        chess_com_id=9644,
     ),
     Study(
         number=10,
@@ -124,6 +157,7 @@ STUDIES: list[Study] = [
         tag="MATE IN 3",
         prompt="White to move · Mate in 3",
         key_move="9. Qd8+ Kxd8 10. Bg5+ Ke8 11. Rd8#",
+        chess_com_id=15775823,
     ),
     Study(
         number=11,
@@ -133,6 +167,9 @@ STUDIES: list[Study] = [
         tag="QUEEN SACRIFICE",
         prompt="Position after 23... Qg3!!",
         key_move="23... Qg3!! (0-1)",
+        search_p1="Levitsky",
+        search_p2="Frank Marshall",
+        search_year=1912,
     ),
     Study(
         number=12,
@@ -142,6 +179,9 @@ STUDIES: list[Study] = [
         tag="KING HUNT",
         prompt="Final position · 18. Kd2#",
         key_move="11. Qxh7+ Kxh7 ... 18. Kd2#",
+        search_p1="Edward Lasker",
+        search_p2="George Thomas",
+        search_year=1912,
     ),
     Study(
         number=13,
@@ -151,6 +191,7 @@ STUDIES: list[Study] = [
         tag="DEFENSE",
         prompt="White to move · Refute the sacrifice",
         key_move="16. Re2!",
+        chess_com_id=15758351,
     ),
     Study(
         number=14,
@@ -160,6 +201,9 @@ STUDIES: list[Study] = [
         tag="DEFLECTION",
         prompt="White to move · Back-rank overload",
         key_move="18. Qg4! Qb5 19. Qc4!",
+        search_p1="Adams",
+        search_p2="Carlos Torre",
+        search_year=1920,
     ),
     Study(
         number=15,
@@ -169,6 +213,7 @@ STUDIES: list[Study] = [
         tag="ZUGZWANG",
         prompt="Black to move · Quiet winning move",
         key_move="25... h6!! (0-1)",
+        chess_com_id=15831,
     ),
     Study(
         number=16,
@@ -178,6 +223,7 @@ STUDIES: list[Study] = [
         tag="ENDGAME",
         prompt="White to move · Activate the king",
         key_move="35. Kg3! Rxc3+ 36. Kh4",
+        chess_com_id=15764511,
     ),
     Study(
         number=17,
@@ -187,6 +233,7 @@ STUDIES: list[Study] = [
         tag="COMBINATION",
         prompt="Position after 26... Re3!!",
         key_move="26... Re3!!",
+        chess_com_id=17069,
     ),
     Study(
         number=18,
@@ -196,6 +243,8 @@ STUDIES: list[Study] = [
         tag="MATE IN 2",
         prompt="White to move · Mate in 2",
         key_move="13. Qxc6+ bxc6 14. Ba6#",
+        search_p1="Esteban Canal",
+        search_year=1934,
     ),
     Study(
         number=19,
@@ -205,6 +254,7 @@ STUDIES: list[Study] = [
         tag="DEFLECTION",
         prompt="Position after 30. Ba3!!",
         key_move="30. Ba3!! Qxa3 31. Nh5+!",
+        chess_com_id=29949,
     ),
     Study(
         number=20,
@@ -214,6 +264,7 @@ STUDIES: list[Study] = [
         tag="QUEEN SACRIFICE",
         prompt="Position after 17... Be6!!",
         key_move="17... Be6!!",
+        chess_com_id=75289,
     ),
     Study(
         number=21,
@@ -223,6 +274,9 @@ STUDIES: list[Study] = [
         tag="QUEEN SACRIFICE",
         prompt="Position after 31. Qxh7+!",
         key_move="31. Qxh7+! (1-0)",
+        search_p1="Bobby Fischer",
+        search_p2="Myagmarsuren",
+        search_year=1967,
     ),
     Study(
         number=22,
@@ -232,6 +286,9 @@ STUDIES: list[Study] = [
         tag="CLASSIC ATTACK",
         prompt="Position after 26. f5!",
         key_move="26. f5! exf5 27. Rxf5",
+        search_p1="Bobby Fischer",
+        search_p2="Boris Spassky",
+        search_year=1972,
     ),
     Study(
         number=23,
@@ -241,6 +298,7 @@ STUDIES: list[Study] = [
         tag="OUTPOST",
         prompt="Position after 16... Nd3!",
         key_move="16... Nd3! (0-1)",
+        chess_com_id=369176,
     ),
     Study(
         number=24,
@@ -250,6 +308,9 @@ STUDIES: list[Study] = [
         tag="KING MARCH",
         prompt="Final position · 34. Kg5!",
         key_move="31. Kh2–Kg3–Kf4–Kg5! (1-0)",
+        search_p1="Nigel Short",
+        search_p2="Jan Timman",
+        search_year=1991,
     ),
     Study(
         number=25,
@@ -259,6 +320,9 @@ STUDIES: list[Study] = [
         tag="AI MILESTONE",
         prompt="Position after 8. Nxe6!",
         key_move="8. Nxe6! (1-0)",
+        search_p1="Deep Blue",
+        search_p2="Garry Kasparov",
+        search_year=1997,
     ),
     Study(
         number=26,
@@ -268,6 +332,7 @@ STUDIES: list[Study] = [
         tag="ROOK SACRIFICE",
         prompt="Position after 24. Rxd4!!",
         key_move="24. Rxd4!! cxd4 25. Re7+",
+        chess_com_id=969971,
     ),
     Study(
         number=27,
@@ -277,6 +342,9 @@ STUDIES: list[Study] = [
         tag="SEVENTH RANK",
         prompt="Position after 39. Rcc7!",
         key_move="39. Rcc7! (1-0)",
+        search_p1="Judit Polgar",
+        search_p2="Garry Kasparov",
+        search_year=2002,
     ),
     Study(
         number=28,
@@ -286,6 +354,9 @@ STUDIES: list[Study] = [
         tag="BRILLIANCY",
         prompt="Black to move · Launch the attack",
         key_move="16... Nde5!!",
+        search_p1="Levon Aronian",
+        search_p2="Viswanathan Anand",
+        search_year=2013,
     ),
     Study(
         number=29,
@@ -295,6 +366,9 @@ STUDIES: list[Study] = [
         tag="MATE IN 2",
         prompt="White to move · Mate in 2",
         key_move="50. Qh6+!! Kxh6 51. Rh8#",
+        search_p1="Magnus Carlsen",
+        search_p2="Sergey Karjakin",
+        search_year=2016,
     ),
     Study(
         number=30,
@@ -304,6 +378,9 @@ STUDIES: list[Study] = [
         tag="AI ZUGZWANG",
         prompt="Position after 22. Rf6!",
         key_move="22. Rf6! (1-0)",
+        search_p1="AlphaZero",
+        search_p2="Stockfish",
+        search_year=2017,
     ),
 ]
 
@@ -693,6 +770,19 @@ def main() -> None:
     for palette in (DARK, LIGHT):
         target = out_dir / f"puzzle-{palette.name}.svg"
         target.write_text(render_study_svg(study, quote, palette), encoding="utf-8")
+
+    readme_html = (
+        '<p align="center">\n'
+        f'  <a href="{html.escape(study.chess_com_url, quote=True)}" title="View {html.escape(study.title, quote=True)} on Chess.com">\n'
+        '    <picture>\n'
+        '      <source media="(prefers-color-scheme: dark)" srcset="./assets/puzzle-dark.svg" />\n'
+        '      <source media="(prefers-color-scheme: light)" srcset="./assets/puzzle-light.svg" />\n'
+        f'      <img src="./assets/puzzle-dark.svg" alt="Daily Classic Chess Study — {html.escape(study.title, quote=True)}" />\n'
+        '    </picture>\n'
+        '  </a>\n'
+        '</p>\n'
+    )
+    Path("README.md").write_text(readme_html, encoding="utf-8")
 
 
 if __name__ == "__main__":

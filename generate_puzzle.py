@@ -14,13 +14,14 @@ SVG_NS = "http://www.w3.org/2000/svg"
 
 
 @dataclass(frozen=True)
-class Puzzle:
+class Study:
     number: int
     title: str
     attribution: str
     fen: str
+    tag: str
     prompt: str
-    solution: str
+    key_move: str
 
 
 @dataclass(frozen=True)
@@ -29,60 +30,282 @@ class Quote:
     author: str
 
 
-# Verified classic Mate-in-2 positions
-PUZZLES: list[Puzzle] = [
-    Puzzle(
+# 30 verified iconic games from chess history (1750–2017)
+# Coprime to 29 quotes -> 870 unique daily combinations
+STUDIES: list[Study] = [
+    Study(
         number=1,
-        title="The Opera Finale",
-        attribution="Paul Morphy · Paris, 1858",
-        fen="4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 16",
+        title="Légal's Mate",
+        attribution="Sire de Légal vs. Saint Brie · Paris, 1750",
+        fen="rn1qkbnr/ppp2p1p/3p2p1/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w - - 0 6",
+        tag="MATE IN 2",
         prompt="White to move · Mate in 2",
-        solution="1. Qb8+ Nxb8  2. Rd8#",
+        key_move="6. Bxf7+ Ke7 7. Nd5#",
     ),
-    Puzzle(
+    Study(
         number=2,
-        title="Philidor's Legacy",
-        attribution="Smothered Mate Study",
-        fen="5r1k/6pp/7N/8/2Q5/8/6PP/6K1 w - - 0 1",
+        title="The Immortal Game",
+        attribution="Anderssen vs. Kieseritzky · London, 1851",
+        fen="r1bk2nr/p2p1pNp/n2B4/1p1NP2P/6P1/3P1Q2/P1P1K3/q5b1 w - - 0 22",
+        tag="MATE IN 2",
         prompt="White to move · Mate in 2",
-        solution="1. Qg8+ Rxg8  2. Nf7#",
+        key_move="22. Qf6+ Nxf6 23. Be7#",
     ),
-    Puzzle(
+    Study(
         number=3,
-        title="Anastasia's Mate",
-        attribution="Classic Rook & Knight Pattern",
-        fen="r4r1k/ppp1N1pp/8/7Q/4R3/8/PPP2PPP/6K1 w - - 0 1",
-        prompt="White to move · Mate in 2",
-        solution="1. Qxh7+ Kxh7  2. Rh4#",
+        title="The Evergreen Game",
+        attribution="Anderssen vs. Dufresne · Berlin, 1852",
+        fen="1r2k1r1/pbppnp1p/1b3P2/8/Q7/B1PB1q2/P4PPP/3R2K1 w - - 0 21",
+        tag="MATE IN 4",
+        prompt="White to move · Mate in 4",
+        key_move="21. Qxd7+ Kxd7 22. Bf5+ Ke8 23. Bd7+ Kf8 24. Bxe7#",
     ),
-    Puzzle(
+    Study(
         number=4,
         title="Boden's Mate",
-        attribution="Samuel Boden · London, 1853",
-        fen="2kr4/pp1n1ppp/2p5/8/5B2/5Q2/PPP2PPP/5BK1 w - - 0 1",
-        prompt="White to move · Mate in 2",
-        solution="1. Qxc6+ bxc6  2. Ba6#",
+        attribution="Schulder vs. Samuel Boden · London, 1853",
+        fen="2k1rb1r/ppp3pp/2n2q2/3B1b2/5P2/2P1BQ2/PP1N1P1P/2KR3R b - - 0 14",
+        tag="MATE IN 2",
+        prompt="Black to move · Mate in 2",
+        key_move="14... Qxc3+ 15. bxc3 Ba3#",
     ),
-    Puzzle(
+    Study(
         number=5,
-        title="Back-Rank Deflection",
-        attribution="Classic Endgame Tactic",
-        fen="3r2k1/5ppp/8/8/8/8/4QPPP/4R1K1 w - - 0 1",
-        prompt="White to move · Mate in 2",
-        solution="1. Qe8+ Rxe8  2. Rxe8#",
+        title="Morphy's Queen Sacrifice",
+        attribution="Louis Paulsen vs. Paul Morphy · New York, 1857",
+        fen="4r1k1/p1pb1ppp/Qbp1r3/8/1P6/2Pq1B2/R2P1PPP/2B2RK1 b - - 0 17",
+        tag="QUEEN SACRIFICE",
+        prompt="Black to move · Find the sacrifice",
+        key_move="17... Qxf3!!",
     ),
-    Puzzle(
+    Study(
         number=6,
-        title="Légal's Mate",
-        attribution="Sire de Légal · Paris, 1750",
-        fen="r2qkbnr/ppp2ppp/2np4/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w KQkq - 0 6",
+        title="The Opera Game",
+        attribution="Paul Morphy · Paris, 1858",
+        fen="4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 16",
+        tag="MATE IN 2",
         prompt="White to move · Mate in 2",
-        solution="1. Bxf7+ Ke7  2. Nd5#",
+        key_move="16. Qb8+ Nxb8 17. Rd8#",
+    ),
+    Study(
+        number=7,
+        title="Double Bishop Sacrifice",
+        attribution="Emanuel Lasker vs. Johann Bauer · Amsterdam, 1889",
+        fen="r4rk1/1b2bppp/ppq1p3/2ppB2n/5P2/1P1BP3/P1PPQ1PP/R4RK1 w - - 0 15",
+        tag="BRILLIANCY",
+        prompt="White to move · Strip the kingside",
+        key_move="15. Bxh7+ Kxh7 16. Qxh5+ Kg8 17. Bxg7!",
+    ),
+    Study(
+        number=8,
+        title="The Immortal Rook",
+        attribution="Steinitz vs. von Bardeleben · Hastings, 1895",
+        fen="r1r1k3/pp1qn2p/5pp1/3p2N1/6Q1/8/PP3PPP/2R1R1K1 w - - 0 22",
+        tag="ROOK SACRIFICE",
+        prompt="White to move · Unstoppable attack",
+        key_move="22. Rxe7+!!",
+    ),
+    Study(
+        number=9,
+        title="Rubinstein's Immortal",
+        attribution="Rotlewi vs. Akiba Rubinstein · Łódź, 1907",
+        fen="2rr2k1/1b3ppp/pb2p3/1p2P3/1P2BPnq/P1N3P1/1B2Q2P/R4R1K b - - 0 22",
+        tag="COMBINATION",
+        prompt="Black to move · Find the combination",
+        key_move="22... Rxc3! 23. gxh4 Rd2!!",
+    ),
+    Study(
+        number=10,
+        title="Réti vs. Tartakower",
+        attribution="Richard Réti vs. Savielly Tartakower · Vienna, 1910",
+        fen="rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w - - 0 9",
+        tag="MATE IN 3",
+        prompt="White to move · Mate in 3",
+        key_move="9. Qd8+ Kxd8 10. Bg5+ Ke8 11. Rd8#",
+    ),
+    Study(
+        number=11,
+        title="The Gold Coin Game",
+        attribution="Levitsky vs. Frank Marshall · Breslau, 1912",
+        fen="5rk1/pp4pp/4p3/2R3Q1/3n4/6qr/P1P2PPP/5RK1 w - - 2 24",
+        tag="QUEEN SACRIFICE",
+        prompt="Position after 23... Qg3!!",
+        key_move="23... Qg3!! (0-1)",
+    ),
+    Study(
+        number=12,
+        title="The King-Hunt Mate",
+        attribution="Edward Lasker vs. George Thomas · London, 1912",
+        fen="rn3r2/pbppq1p1/1p2pN2/8/3P2NP/6P1/PPPKBP1R/R5k1 b - - 6 18",
+        tag="KING HUNT",
+        prompt="Final position · 18. Kd2#",
+        key_move="11. Qxh7+ Kxh7 ... 18. Kd2#",
+    ),
+    Study(
+        number=13,
+        title="The Marshall Attack",
+        attribution="Capablanca vs. Frank Marshall · New York, 1918",
+        fen="r1b2rk1/2p2ppp/p2b4/1p6/3P3q/1BP2Q1P/PP3nP1/RNB1R1K1 w - - 0 16",
+        tag="DEFENSE",
+        prompt="White to move · Refute the sacrifice",
+        key_move="16. Re2!",
+    ),
+    Study(
+        number=14,
+        title="Adams vs. Torre",
+        attribution="Edwin Adams vs. Carlos Torre · New Orleans, 1920",
+        fen="2r1r1k1/1p3ppp/3p1b2/pq1P4/6Q1/5N2/PP2RPPP/4R1K1 w - - 2 18",
+        tag="DEFLECTION",
+        prompt="White to move · Back-rank overload",
+        key_move="18. Qg4! Qb5 19. Qc4!",
+    ),
+    Study(
+        number=15,
+        title="The Immortal Zugzwang",
+        attribution="Sämisch vs. Aron Nimzowitsch · Copenhagen, 1923",
+        fen="6k1/3q2pp/p2bp3/3p1r2/1p1Pp3/3bQ1PP/PP1B1rB1/1N2R1RK b - - 0 25",
+        tag="ZUGZWANG",
+        prompt="Black to move · Quiet winning move",
+        key_move="25... h6!! (0-1)",
+    ),
+    Study(
+        number=16,
+        title="Capablanca's King Walk",
+        attribution="Capablanca vs. Tartakower · New York, 1924",
+        fen="5k2/p1p4R/1pr5/3p1pP1/P2P1P2/2P2K2/8/8 w - - 0 35",
+        tag="ENDGAME",
+        prompt="White to move · Activate the king",
+        key_move="35. Kg3! Rxc3+ 36. Kh4",
+    ),
+    Study(
+        number=17,
+        title="Baden-Baden Immortal",
+        attribution="Réti vs. Alexander Alekhine · Baden-Baden, 1925",
+        fen="r5k1/1pq2pp1/2p2n2/1PNn4/2QN2b1/4r1P1/3RPP2/2R3KB w - - 1 27",
+        tag="COMBINATION",
+        prompt="Position after 26... Re3!!",
+        key_move="26... Re3!!",
+    ),
+    Study(
+        number=18,
+        title="The Peruvian Immortal",
+        attribution="Esteban Canal vs. NN · Budapest, 1934",
+        fen="2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/7q w - - 0 13",
+        tag="MATE IN 2",
+        prompt="White to move · Mate in 2",
+        key_move="13. Qxc6+ bxc6 14. Ba6#",
+    ),
+    Study(
+        number=19,
+        title="Botvinnik's Masterpiece",
+        attribution="Botvinnik vs. Capablanca · AVRO, 1938",
+        fen="8/p3q1kp/1p2Pnp1/3pQ3/2pP4/BnP3N1/6PP/6K1 b - - 1 30",
+        tag="DEFLECTION",
+        prompt="Position after 30. Ba3!!",
+        key_move="30. Ba3!! Qxa3 31. Nh5+!",
+    ),
+    Study(
+        number=20,
+        title="The Game of the Century",
+        attribution="Donald Byrne vs. Bobby Fischer · New York, 1956",
+        fen="r3r1k1/pp3pbp/1qp1b1p1/2B5/2BP4/Q1n2N2/P4PPP/3R1K1R w - - 4 18",
+        tag="QUEEN SACRIFICE",
+        prompt="Position after 17... Be6!!",
+        key_move="17... Be6!!",
+    ),
+    Study(
+        number=21,
+        title="Sousse Brilliancy",
+        attribution="Bobby Fischer vs. Myagmarsuren · Sousse, 1967",
+        fen="2r2qk1/r4p1Q/b3pBp1/n3P2P/p2p3R/P5P1/2p2PB1/R5K1 b - - 0 31",
+        tag="QUEEN SACRIFICE",
+        prompt="Position after 31. Qxh7+!",
+        key_move="31. Qxh7+! (1-0)",
+    ),
+    Study(
+        number=22,
+        title="Reykjavik, Game 6",
+        attribution="Bobby Fischer vs. Boris Spassky · Reykjavik, 1972",
+        fen="1r3n1k/r3q1p1/4p2p/p1p1PP2/2Bp4/1P5Q/P5PP/2R2RK1 b - - 0 26",
+        tag="CLASSIC ATTACK",
+        prompt="Position after 26. f5!",
+        key_move="26. f5! exf5 27. Rxf5",
+    ),
+    Study(
+        number=23,
+        title="The Octopus Knight",
+        attribution="Karpov vs. Garry Kasparov · Moscow, 1985",
+        fen="r2qr1k1/5ppp/p4n2/1pbP1bB1/8/N1Nn1B2/PP1Q1PPP/3R1RK1 w - - 2 17",
+        tag="OUTPOST",
+        prompt="Position after 16... Nd3!",
+        key_move="16... Nd3! (0-1)",
+    ),
+    Study(
+        number=24,
+        title="Short's King March",
+        attribution="Nigel Short vs. Jan Timman · Tilburg, 1991",
+        fen="2b1rrk1/2pR1p2/1pq1pQp1/p3P1Kp/P1PR3P/5N2/2P2PP1/8 b - - 7 34",
+        tag="KING MARCH",
+        prompt="Final position · 34. Kg5!",
+        key_move="31. Kh2–Kg3–Kf4–Kg5! (1-0)",
+    ),
+    Study(
+        number=25,
+        title="Deep Blue vs. Kasparov",
+        attribution="IBM Deep Blue vs. Kasparov · New York, 1997",
+        fen="r1bqkb1r/pp1n1pp1/2p1Nn1p/8/3P4/3B1N2/PPP2PPP/R1BQK2R b KQkq - 0 8",
+        tag="AI MILESTONE",
+        prompt="Position after 8. Nxe6!",
+        key_move="8. Nxe6! (1-0)",
+    ),
+    Study(
+        number=26,
+        title="Kasparov's Immortal",
+        attribution="Kasparov vs. Veselin Topalov · Wijk aan Zee, 1999",
+        fen="b2r3r/k4p1p/p2q1np1/NppP4/3R1Q2/P4PPB/1PP4P/1K2R3 b - - 0 24",
+        tag="ROOK SACRIFICE",
+        prompt="Position after 24. Rxd4!!",
+        key_move="24. Rxd4!! cxd4 25. Re7+",
+    ),
+    Study(
+        number=27,
+        title="Polgar's Historic Win",
+        attribution="Judit Polgar vs. Garry Kasparov · Moscow, 2002",
+        fen="1k3r2/p1RR2p1/1p6/2p2P2/2P5/4K3/PP3P1r/8 b - - 7 39",
+        tag="SEVENTH RANK",
+        prompt="Position after 39. Rcc7!",
+        key_move="39. Rcc7! (1-0)",
+    ),
+    Study(
+        number=28,
+        title="Anand's Immortal",
+        attribution="Levon Aronian vs. Viswanathan Anand · Wijk aan Zee, 2013",
+        fen="2rq1rk1/pb1n1ppN/4p3/1pb5/3P1Pn1/P1N5/1PQ1B1PP/R1B2RK1 b - - 0 16",
+        tag="BRILLIANCY",
+        prompt="Black to move · Launch the attack",
+        key_move="16... Nde5!!",
+    ),
+    Study(
+        number=29,
+        title="World Championship Finale",
+        attribution="Magnus Carlsen vs. Sergey Karjakin · New York, 2016",
+        fen="2R5/4bppk/1p1p4/5R1P/4PQ2/5P2/r4q1P/7K w - - 5 50",
+        tag="MATE IN 2",
+        prompt="White to move · Mate in 2",
+        key_move="50. Qh6+!! Kxh6 51. Rh8#",
+    ),
+    Study(
+        number=30,
+        title="AlphaZero vs. Stockfish",
+        attribution="AlphaZero vs. Stockfish 8 · DeepMind, 2017",
+        fen="r1q1rbk1/p2pnpnp/1pb2Rp1/2p1P3/5BQ1/4NNPP/PP3PB1/R5K1 b - - 6 22",
+        tag="AI ZUGZWANG",
+        prompt="Position after 22. Rf6!",
+        key_move="22. Rf6! (1-0)",
     ),
 ]
 
 # 29 curated quotes across Chess, Computer Science, and Strategy/Technology
-# (coprime to 6 puzzles -> 174 unique daily combinations)
 QUOTES: list[Quote] = [
     # Chess Players
     Quote("Without the element of enjoyment, it is not worth trying to excel at anything.", "Garry Kasparov"),
@@ -233,7 +456,7 @@ def parse_fen_board(fen: str) -> list[list[str | None]]:
     return rows
 
 
-def render_puzzle_svg(puzzle: Puzzle, quote: Quote, p: PuzzlePalette) -> str:
+def render_study_svg(study: Study, quote: Quote, p: PuzzlePalette) -> str:
     width, height = 820, 316
     board_size = 224
     cell = board_size / 8  # 28px
@@ -262,7 +485,7 @@ def render_puzzle_svg(puzzle: Puzzle, quote: Quote, p: PuzzlePalette) -> str:
             f'text-anchor="end" class="coord">{rank_ch}</text>'
         )
 
-    board = parse_fen_board(puzzle.fen)
+    board = parse_fen_board(study.fen)
     pieces_svg: list[str] = []
     scale = (cell * 0.84) / 45.0
     offset = (cell - 45.0 * scale) / 2.0
@@ -294,6 +517,18 @@ def render_puzzle_svg(puzzle: Puzzle, quote: Quote, p: PuzzlePalette) -> str:
     author_y = q_y + len(wrapped_quote[:2]) * 17 + 4
 
     right_x = 324
+    col_w = 456
+
+    pill_w = max(106, int(len(study.tag) * 7.4 + 26))
+    pill_x = col_w - pill_w
+    pill_cx = pill_x + pill_w / 2.0
+
+    prompt_w = min(col_w, max(246, int(len(study.prompt) * 8.1 + 48)))
+    is_black_move = study.prompt.startswith("Black") or (
+        not study.prompt.startswith("White") and study.fen.split()[1] == "b"
+    )
+    dot_fill = p.black_fill if is_black_move else p.white_fill
+    dot_stroke = p.black_stroke if is_black_move else p.white_stroke
 
     return f"""<svg xmlns="{SVG_NS}" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
   <defs>
@@ -329,7 +564,7 @@ def render_puzzle_svg(puzzle: Puzzle, quote: Quote, p: PuzzlePalette) -> str:
     }}
     .title {{
       font-family: Georgia, 'Times New Roman', serif;
-      font-size: 27px;
+      font-size: 26px;
       fill: {p.text_primary};
       font-weight: 400;
     }}
@@ -340,7 +575,7 @@ def render_puzzle_svg(puzzle: Puzzle, quote: Quote, p: PuzzlePalette) -> str:
     }}
     .prompt {{
       font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
-      font-size: 13px;
+      font-size: 12.5px;
       fill: {p.text_primary};
       font-weight: 600;
     }}
@@ -377,22 +612,22 @@ def render_puzzle_svg(puzzle: Puzzle, quote: Quote, p: PuzzlePalette) -> str:
 
   <!-- Editorial Study Details -->
   <g transform="translate({right_x}, 0)">
-    <text x="0" y="56" class="kicker">DAILY STUDY  ·  NO. {puzzle.number:02d}</text>
-    <rect x="334" y="42" width="122" height="22" rx="11"
+    <text x="0" y="56" class="kicker">DAILY STUDY  ·  NO. {study.number:02d}</text>
+    <rect x="{pill_x}" y="42" width="{pill_w}" height="22" rx="11"
           fill="{p.pill_bg}" stroke="{p.accent}" stroke-width="0.8" />
-    <text x="395" y="56.5" text-anchor="middle" class="pill-text">MATE IN 2</text>
+    <text x="{pill_cx:.1f}" y="56.5" text-anchor="middle" class="pill-text">{html.escape(study.tag)}</text>
 
     <line x1="0" y1="76" x2="48" y2="76" stroke="url(#accent-{p.name})" stroke-width="2" stroke-linecap="round" />
 
-    <text x="0" y="120" class="title">{html.escape(puzzle.title)}</text>
-    <text x="0" y="146" class="attr">{html.escape(puzzle.attribution)}</text>
+    <text x="0" y="120" class="title">{html.escape(study.title)}</text>
+    <text x="0" y="146" class="attr">{html.escape(study.attribution)}</text>
 
-    <rect x="0" y="170" width="246" height="34" rx="6"
+    <rect x="0" y="170" width="{prompt_w}" height="34" rx="6"
           fill="{p.pill_bg}" opacity="0.55" stroke="{p.divider}" stroke-width="1" />
-    <circle cx="16" cy="187" r="4" fill="{p.white_fill}" stroke="{p.white_stroke}" stroke-width="1" />
-    <text x="29" y="191.5" class="prompt">{html.escape(puzzle.prompt)}</text>
+    <circle cx="16" cy="187" r="4" fill="{dot_fill}" stroke="{dot_stroke}" stroke-width="1.1" />
+    <text x="29" y="191.5" class="prompt">{html.escape(study.prompt)}</text>
 
-    <line x1="0" y1="226" x2="456" y2="226" stroke="{p.divider}" stroke-width="1" />
+    <line x1="0" y1="226" x2="{col_w}" y2="226" stroke="{p.divider}" stroke-width="1" />
 
 {chr(10).join(quote_lines_svg)}
     <text x="0" y="{author_y}" class="quote-author">— {html.escape(quote.author)}</text>
@@ -407,7 +642,7 @@ def parse_args() -> argparse.Namespace:
         "--puzzle-index",
         type=int,
         default=None,
-        help="Optional 0-based puzzle index (defaults to rotating daily by date).",
+        help="Optional 0-based study index (defaults to rotating daily by date).",
     )
     parser.add_argument(
         "--quote-index",
@@ -421,17 +656,17 @@ def parse_args() -> argparse.Namespace:
 def main() -> None:
     args = parse_args()
     ordinal = date.today().toordinal()
-    p_idx = args.puzzle_index if args.puzzle_index is not None else ordinal % len(PUZZLES)
+    s_idx = args.puzzle_index if args.puzzle_index is not None else ordinal % len(STUDIES)
     q_idx = args.quote_index if args.quote_index is not None else ordinal % len(QUOTES)
 
-    puzzle = PUZZLES[p_idx % len(PUZZLES)]
+    study = STUDIES[s_idx % len(STUDIES)]
     quote = QUOTES[q_idx % len(QUOTES)]
 
     out_dir = Path("assets")
     out_dir.mkdir(parents=True, exist_ok=True)
     for palette in (DARK, LIGHT):
         target = out_dir / f"puzzle-{palette.name}.svg"
-        target.write_text(render_puzzle_svg(puzzle, quote, palette), encoding="utf-8")
+        target.write_text(render_study_svg(study, quote, palette), encoding="utf-8")
 
 
 if __name__ == "__main__":

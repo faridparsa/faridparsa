@@ -1,4 +1,4 @@
-name: Update Typing Quote SVG
+name: Update Daily Chess Study
 
 on:
   schedule:
@@ -18,12 +18,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate SVG
-        run: python generate_quote.py --output assets/typing-quote.svg
+      - name: Generate daily chess study SVGs
+        run: python generate_puzzle.py
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/typing-quote.svg
-          git diff --cached --quiet || (git commit -m "chore: update typing quote SVG" && git push)
+          git add assets/puzzle-dark.svg assets/puzzle-light.svg
+          git diff --cached --quiet || (git commit -m "chore: update daily chess study SVG" && git push)

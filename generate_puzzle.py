@@ -8,6 +8,8 @@ from dataclasses import dataclass
 from datetime import date
 import html
 from pathlib import Path
+import random
+import re
 import textwrap
 
 SVG_NS = "http://www.w3.org/2000/svg"
@@ -650,20 +652,44 @@ def parse_args() -> argparse.Namespace:
         default=None,
         help="Optional 0-based quote index (defaults to rotating daily by date).",
     )
+    parser.add_argument(
+        "--random",
+        action="store_true",
+        help="Pick a random study and quote different from the currently rendered SVG.",
+    )
     return parser.parse_args()
+
+
+def _current_displayed_state(svg_path: Path) -> tuple[int | None, str | None]:
+    if not svg_path.exists():
+        return None, None
+    content = svg_path.read_text(encoding="utf-8")
+    study_match = re.search(r"DAILY STUDY\s+·\s+NO\.\s+(\d+)", content)
+    author_match = re.search(r'class="quote-author">—\s*([^<]+)</text>', content)
+    current_num = int(study_match.group(1)) if study_match else None
+    current_author = html.unescape(author_match.group(1)).strip() if author_match else None
+    return current_num, current_author
 
 
 def main() -> None:
     args = parse_args()
-    ordinal = date.today().toordinal()
-    s_idx = args.puzzle_index if args.puzzle_index is not None else ordinal % len(STUDIES)
-    q_idx = args.quote_index if args.quote_index is not None else ordinal % len(QUOTES)
+    out_dir = Path("assets")
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.random:
+        current_num, current_author = _current_displayed_state(out_dir / "puzzle-dark.svg")
+        study_candidates = [i for i, s in enumerate(STUDIES) if s.number != current_num] or list(range(len(STUDIES)))
+        quote_candidates = [i for i, q in enumerate(QUOTES) if q.author != current_author] or list(range(len(QUOTES)))
+        s_idx = args.puzzle_index if args.puzzle_index is not None else random.choice(study_candidates)
+        q_idx = args.quote_index if args.quote_index is not None else random.choice(quote_candidates)
+    else:
+        ordinal = date.today().toordinal()
+        s_idx = args.puzzle_index if args.puzzle_index is not None else ordinal % len(STUDIES)
+        q_idx = args.quote_index if args.quote_index is not None else ordinal % len(QUOTES)
 
     study = STUDIES[s_idx % len(STUDIES)]
     quote = QUOTES[q_idx % len(QUOTES)]
 
-    out_dir = Path("assets")
-    out_dir.mkdir(parents=True, exist_ok=True)
     for palette in (DARK, LIGHT):
         target = out_dir / f"puzzle-{palette.name}.svg"
         target.write_text(render_study_svg(study, quote, palette), encoding="utf-8")

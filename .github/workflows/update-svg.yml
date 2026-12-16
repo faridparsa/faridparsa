@@ -19,7 +19,12 @@ jobs:
           python-version: "3.12"
 
       - name: Generate daily chess study SVGs
-        run: python generate_puzzle.py
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python generate_puzzle.py --random
+          else
+            python generate_puzzle.py
+          fi
 
       - name: Commit and push if changed
         run: |

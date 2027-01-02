@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://www.chess.com/games/view/520" title="View The Evergreen Game on Chess.com">
+  <a href="https://www.chess.com/games/search?p1=Schulder&amp;p2=Boden&amp;year=1853" title="View Boden&#x27;s Mate on Chess.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/puzzle-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/puzzle-light.svg" />
-      <img src="./assets/puzzle-dark.svg" alt="Daily Classic Chess Study — The Evergreen Game" />
+      <img src="./assets/puzzle-dark.svg" alt="Daily Classic Chess Study — Boden&#x27;s Mate" />
     </picture>
   </a>
 </p>
